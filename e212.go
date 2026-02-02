@@ -18,40 +18,7 @@ func getE212() *iradix.Tree {
 	t.Insert([]byte("202"), "GR")
 	t.Insert([]byte("204"), "NL")
 	t.Insert([]byte("206"), "BE")
-	t.Insert([]byte("2081"), "MC")
-	t.Insert([]byte("2082"), "FR")
-	t.Insert([]byte("2083"), "FR")
-	t.Insert([]byte("2084"), "FR")
-	t.Insert([]byte("2085"), "FR")
-	t.Insert([]byte("2086"), "FR")
-	t.Insert([]byte("2087"), "FR")
-	t.Insert([]byte("2088"), "FR")
-	t.Insert([]byte("2089"), "FR")
-	t.Insert([]byte("20810"), "MC")
-	t.Insert([]byte("20811"), "FR")
-	t.Insert([]byte("20812"), "FR")
-	t.Insert([]byte("20813"), "FR")
-	t.Insert([]byte("20814"), "FR")
-	t.Insert([]byte("20815"), "FR")
-	t.Insert([]byte("20816"), "FR")
-	t.Insert([]byte("20817"), "FR")
-	t.Insert([]byte("20818"), "FR")
-	t.Insert([]byte("20820"), "MC")
-	t.Insert([]byte("20821"), "FR")
-	t.Insert([]byte("20822"), "FR")
-	t.Insert([]byte("20823"), "FR")
-	t.Insert([]byte("20824"), "FR")
-	t.Insert([]byte("20825"), "FR")
-	t.Insert([]byte("20826"), "FR")
-	t.Insert([]byte("20827"), "FR")
-	t.Insert([]byte("20828"), "FR")
-	t.Insert([]byte("20830"), "FR")
-	t.Insert([]byte("20831"), "FR")
-	t.Insert([]byte("20888"), "FR")
-	t.Insert([]byte("20890"), "FR")
-	t.Insert([]byte("20891"), "FR")
-	t.Insert([]byte("20892"), "FR")
-	t.Insert([]byte("20894"), "FR")
+	t.Insert([]byte("208"), "FR")
 	t.Insert([]byte("212"), "MC")
 	t.Insert([]byte("213"), "AD")
 	t.Insert([]byte("214"), "ES")
@@ -61,7 +28,6 @@ func getE212() *iradix.Tree {
 	t.Insert([]byte("220"), "RS")
 	t.Insert([]byte("221"), "XK")
 	t.Insert([]byte("222"), "IT")
-	t.Insert([]byte("225"), "VA")
 	t.Insert([]byte("226"), "RO")
 	t.Insert([]byte("228"), "CH")
 	t.Insert([]byte("230"), "CZ")
@@ -77,7 +43,16 @@ func getE212() *iradix.Tree {
 	t.Insert([]byte("247"), "LV")
 	t.Insert([]byte("248"), "EE")
 	t.Insert([]byte("250"), "RU")
-	t.Insert([]byte("255"), "UA")
+	t.Insert([]byte("2550"), "MD")
+	t.Insert([]byte("2551"), "UA")
+	t.Insert([]byte("2552"), "UA")
+	t.Insert([]byte("2553"), "UA")
+	t.Insert([]byte("2554"), "UA")
+	t.Insert([]byte("2556"), "UA")
+	t.Insert([]byte("2557"), "UA")
+	t.Insert([]byte("25510"), "UA")
+	t.Insert([]byte("25521"), "UA")
+	t.Insert([]byte("25599"), "UA")
 	t.Insert([]byte("257"), "BY")
 	t.Insert([]byte("259"), "MD")
 	t.Insert([]byte("260"), "PL")
@@ -103,25 +78,311 @@ func getE212() *iradix.Tree {
 	t.Insert([]byte("297"), "ME")
 	t.Insert([]byte("302"), "CA")
 	t.Insert([]byte("308"), "PM")
-	t.Insert([]byte("310"), "US")
-	t.Insert([]byte("311"), "US")
+	t.Insert([]byte("3104"), "US")
+	t.Insert([]byte("3105"), "US")
+	t.Insert([]byte("3106"), "US")
+	t.Insert([]byte("31012"), "US")
+	t.Insert([]byte("31013"), "US")
+	t.Insert([]byte("31015"), "US")
+	t.Insert([]byte("31020"), "US")
+	t.Insert([]byte("31030"), "US")
+	t.Insert([]byte("31032"), "US")
+	t.Insert([]byte("31033"), "US")
+	t.Insert([]byte("31034"), "US")
+	t.Insert([]byte("31035"), "US")
+	t.Insert([]byte("31050"), "US")
+	t.Insert([]byte("31053"), "US")
+	t.Insert([]byte("31054"), "US")
+	t.Insert([]byte("31059"), "BM")
+	t.Insert([]byte("31066"), "US")
+	t.Insert([]byte("31070"), "US")
+	t.Insert([]byte("31080"), "US")
+	t.Insert([]byte("31090"), "US")
+	t.Insert([]byte("310100"), "US")
+	t.Insert([]byte("310110"), "US")
+	t.Insert([]byte("310120"), "VI")
+	t.Insert([]byte("310130"), "US")
+	t.Insert([]byte("310140"), "US")
+	t.Insert([]byte("310150"), "US")
+	t.Insert([]byte("310160"), "US")
+	t.Insert([]byte("310170"), "US")
+	t.Insert([]byte("310180"), "US")
+	t.Insert([]byte("310190"), "US")
+	t.Insert([]byte("310260"), "VI")
+	t.Insert([]byte("310320"), "US")
+	t.Insert([]byte("310330"), "US")
+	t.Insert([]byte("310340"), "US")
+	t.Insert([]byte("310360"), "US")
+	t.Insert([]byte("310370"), "US")
+	t.Insert([]byte("310390"), "US")
+	t.Insert([]byte("310400"), "US")
+	t.Insert([]byte("310410"), "VI")
+	t.Insert([]byte("310430"), "US")
+	t.Insert([]byte("310440"), "US")
+	t.Insert([]byte("310450"), "US")
+	t.Insert([]byte("310460"), "US")
+	t.Insert([]byte("310470"), "US")
+	t.Insert([]byte("310480"), "US")
+	t.Insert([]byte("310490"), "US")
+	t.Insert([]byte("310500"), "US")
+	t.Insert([]byte("310510"), "US")
+	t.Insert([]byte("310520"), "US")
+	t.Insert([]byte("310530"), "US")
+	t.Insert([]byte("310540"), "US")
+	t.Insert([]byte("310550"), "US")
+	t.Insert([]byte("310570"), "US")
+	t.Insert([]byte("310580"), "US")
+	t.Insert([]byte("310590"), "US")
+	t.Insert([]byte("310591"), "US")
+	t.Insert([]byte("310592"), "US")
+	t.Insert([]byte("310593"), "US")
+	t.Insert([]byte("310594"), "US")
+	t.Insert([]byte("310595"), "US")
+	t.Insert([]byte("310596"), "US")
+	t.Insert([]byte("310597"), "US")
+	t.Insert([]byte("310598"), "US")
+	t.Insert([]byte("310599"), "US")
+	t.Insert([]byte("310600"), "US")
+	t.Insert([]byte("310610"), "US")
+	t.Insert([]byte("310620"), "US")
+	t.Insert([]byte("310640"), "US")
+	t.Insert([]byte("310650"), "US")
+	t.Insert([]byte("310670"), "US")
+	t.Insert([]byte("310680"), "US")
+	t.Insert([]byte("310690"), "US")
+	t.Insert([]byte("310700"), "US")
+	t.Insert([]byte("310710"), "US")
+	t.Insert([]byte("310720"), "US")
+	t.Insert([]byte("310730"), "US")
+	t.Insert([]byte("310740"), "US")
+	t.Insert([]byte("310750"), "US")
+	t.Insert([]byte("310770"), "US")
+	t.Insert([]byte("310810"), "US")
+	t.Insert([]byte("310820"), "US")
+	t.Insert([]byte("310840"), "US")
+	t.Insert([]byte("310850"), "US")
+	t.Insert([]byte("310860"), "US")
+	t.Insert([]byte("310880"), "US")
+	t.Insert([]byte("310890"), "US")
+	t.Insert([]byte("310891"), "US")
+	t.Insert([]byte("310892"), "US")
+	t.Insert([]byte("310893"), "US")
+	t.Insert([]byte("310894"), "US")
+	t.Insert([]byte("310895"), "US")
+	t.Insert([]byte("310896"), "US")
+	t.Insert([]byte("310897"), "US")
+	t.Insert([]byte("310898"), "US")
+	t.Insert([]byte("310899"), "US")
+	t.Insert([]byte("310900"), "US")
+	t.Insert([]byte("310910"), "US")
+	t.Insert([]byte("310920"), "US")
+	t.Insert([]byte("310930"), "US")
+	t.Insert([]byte("310940"), "US")
+	t.Insert([]byte("310950"), "US")
+	t.Insert([]byte("310960"), "US")
+	t.Insert([]byte("310970"), "US")
+	t.Insert([]byte("310990"), "US")
+	t.Insert([]byte("3110"), "US")
+	t.Insert([]byte("31110"), "US")
+	t.Insert([]byte("31112"), "US")
+	t.Insert([]byte("31120"), "US")
+	t.Insert([]byte("31130"), "US")
+	t.Insert([]byte("31140"), "US")
+	t.Insert([]byte("31150"), "US")
+	t.Insert([]byte("31160"), "US")
+	t.Insert([]byte("31170"), "US")
+	t.Insert([]byte("31180"), "US")
+	t.Insert([]byte("31190"), "US")
+	t.Insert([]byte("311100"), "US")
+	t.Insert([]byte("311110"), "US")
+	t.Insert([]byte("311120"), "US")
+	t.Insert([]byte("311130"), "US")
+	t.Insert([]byte("311140"), "US")
+	t.Insert([]byte("311150"), "US")
+	t.Insert([]byte("311170"), "US")
+	t.Insert([]byte("311190"), "US")
+	t.Insert([]byte("311200"), "US")
+	t.Insert([]byte("311210"), "US")
+	t.Insert([]byte("311220"), "US")
+	t.Insert([]byte("311230"), "US")
+	t.Insert([]byte("311240"), "US")
+	t.Insert([]byte("311250"), "US")
+	t.Insert([]byte("311270"), "US")
+	t.Insert([]byte("311271"), "US")
+	t.Insert([]byte("311272"), "US")
+	t.Insert([]byte("311273"), "US")
+	t.Insert([]byte("311274"), "US")
+	t.Insert([]byte("311275"), "US")
+	t.Insert([]byte("311276"), "US")
+	t.Insert([]byte("311277"), "US")
+	t.Insert([]byte("311278"), "US")
+	t.Insert([]byte("311279"), "US")
+	t.Insert([]byte("311280"), "US")
+	t.Insert([]byte("311281"), "US")
+	t.Insert([]byte("311282"), "US")
+	t.Insert([]byte("311283"), "US")
+	t.Insert([]byte("311284"), "US")
+	t.Insert([]byte("311285"), "US")
+	t.Insert([]byte("311286"), "US")
+	t.Insert([]byte("311287"), "US")
+	t.Insert([]byte("311288"), "US")
+	t.Insert([]byte("311289"), "US")
+	t.Insert([]byte("311320"), "US")
+	t.Insert([]byte("311330"), "US")
+	t.Insert([]byte("311340"), "US")
+	t.Insert([]byte("311350"), "US")
+	t.Insert([]byte("311370"), "US")
+	t.Insert([]byte("311380"), "US")
+	t.Insert([]byte("311390"), "US")
+	t.Insert([]byte("311400"), "US")
+	t.Insert([]byte("311410"), "US")
+	t.Insert([]byte("311420"), "US")
+	t.Insert([]byte("311430"), "US")
+	t.Insert([]byte("311440"), "US")
+	t.Insert([]byte("311450"), "US")
+	t.Insert([]byte("311470"), "VI")
+	t.Insert([]byte("311480"), "US")
+	t.Insert([]byte("311490"), "US")
+	t.Insert([]byte("311530"), "US")
+	t.Insert([]byte("311540"), "US")
+	t.Insert([]byte("311550"), "US")
+	t.Insert([]byte("311560"), "US")
+	t.Insert([]byte("311570"), "US")
+	t.Insert([]byte("311580"), "US")
+	t.Insert([]byte("311590"), "US")
+	t.Insert([]byte("311600"), "US")
+	t.Insert([]byte("311630"), "US")
+	t.Insert([]byte("311640"), "US")
+	t.Insert([]byte("311650"), "US")
+	t.Insert([]byte("311660"), "US")
+	t.Insert([]byte("311670"), "US")
+	t.Insert([]byte("311680"), "US")
+	t.Insert([]byte("311690"), "US")
+	t.Insert([]byte("311730"), "US")
+	t.Insert([]byte("311740"), "US")
+	t.Insert([]byte("311770"), "US")
+	t.Insert([]byte("311780"), "AS")
+	t.Insert([]byte("311790"), "US")
+	t.Insert([]byte("311800"), "US")
+	t.Insert([]byte("311810"), "US")
+	t.Insert([]byte("311820"), "US")
+	t.Insert([]byte("311830"), "US")
+	t.Insert([]byte("311840"), "US")
+	t.Insert([]byte("311850"), "US")
+	t.Insert([]byte("311860"), "US")
+	t.Insert([]byte("311870"), "US")
+	t.Insert([]byte("311880"), "US")
+	t.Insert([]byte("311882"), "US")
+	t.Insert([]byte("311890"), "US")
+	t.Insert([]byte("311900"), "US")
+	t.Insert([]byte("311920"), "US")
+	t.Insert([]byte("311930"), "US")
+	t.Insert([]byte("311950"), "US")
+	t.Insert([]byte("311970"), "US")
+	t.Insert([]byte("311980"), "US")
+	t.Insert([]byte("311990"), "US")
 	t.Insert([]byte("312"), "US")
-	t.Insert([]byte("313"), "US")
+	t.Insert([]byte("3130"), "US")
+	t.Insert([]byte("31310"), "US")
+	t.Insert([]byte("31320"), "US")
+	t.Insert([]byte("31330"), "US")
+	t.Insert([]byte("31340"), "US")
+	t.Insert([]byte("31360"), "US")
+	t.Insert([]byte("31361"), "US")
+	t.Insert([]byte("31370"), "US")
+	t.Insert([]byte("31380"), "US")
+	t.Insert([]byte("31390"), "US")
+	t.Insert([]byte("313100"), "US")
+	t.Insert([]byte("313110"), "US")
+	t.Insert([]byte("313120"), "US")
+	t.Insert([]byte("313130"), "US")
+	t.Insert([]byte("313140"), "US")
+	t.Insert([]byte("313150"), "US")
+	t.Insert([]byte("313160"), "US")
+	t.Insert([]byte("313170"), "US")
+	t.Insert([]byte("313180"), "US")
+	t.Insert([]byte("313190"), "US")
+	t.Insert([]byte("313200"), "US")
+	t.Insert([]byte("313210"), "US")
+	t.Insert([]byte("313220"), "US")
+	t.Insert([]byte("313230"), "US")
+	t.Insert([]byte("313240"), "US")
+	t.Insert([]byte("313250"), "US")
+	t.Insert([]byte("313260"), "US")
+	t.Insert([]byte("313280"), "US")
+	t.Insert([]byte("313290"), "US")
+	t.Insert([]byte("313300"), "US")
+	t.Insert([]byte("313310"), "US")
+	t.Insert([]byte("313320"), "US")
+	t.Insert([]byte("313330"), "US")
+	t.Insert([]byte("313340"), "US")
+	t.Insert([]byte("313370"), "US")
+	t.Insert([]byte("313380"), "US")
+	t.Insert([]byte("313390"), "US")
+	t.Insert([]byte("313400"), "US")
+	t.Insert([]byte("313410"), "US")
+	t.Insert([]byte("313420"), "US")
+	t.Insert([]byte("313440"), "US")
+	t.Insert([]byte("313450"), "US")
+	t.Insert([]byte("313460"), "US")
+	t.Insert([]byte("313470"), "US")
+	t.Insert([]byte("313480"), "US")
+	t.Insert([]byte("313490"), "US")
+	t.Insert([]byte("313500"), "US")
+	t.Insert([]byte("313510"), "US")
+	t.Insert([]byte("313520"), "US")
+	t.Insert([]byte("313540"), "US")
+	t.Insert([]byte("313550"), "US")
+	t.Insert([]byte("313560"), "US")
+	t.Insert([]byte("313570"), "US")
+	t.Insert([]byte("313580"), "US")
+	t.Insert([]byte("313590"), "US")
+	t.Insert([]byte("313600"), "US")
+	t.Insert([]byte("313610"), "US")
+	t.Insert([]byte("313620"), "US")
+	t.Insert([]byte("313630"), "US")
+	t.Insert([]byte("313640"), "US")
+	t.Insert([]byte("313650"), "US")
+	t.Insert([]byte("313660"), "US")
+	t.Insert([]byte("313670"), "US")
+	t.Insert([]byte("313680"), "US")
+	t.Insert([]byte("313690"), "US")
+	t.Insert([]byte("313700"), "US")
+	t.Insert([]byte("313710"), "US")
+	t.Insert([]byte("313720"), "US")
+	t.Insert([]byte("313730"), "US")
+	t.Insert([]byte("313740"), "US")
+	t.Insert([]byte("313750"), "US")
+	t.Insert([]byte("313760"), "US")
+	t.Insert([]byte("313770"), "US")
+	t.Insert([]byte("313790"), "PR")
+	t.Insert([]byte("313840"), "US")
+	t.Insert([]byte("313850"), "US")
+	t.Insert([]byte("313860"), "US")
+	t.Insert([]byte("313870"), "US")
+	t.Insert([]byte("313880"), "US")
+	t.Insert([]byte("313890"), "US")
+	t.Insert([]byte("313900"), "US")
+	t.Insert([]byte("313910"), "US")
+	t.Insert([]byte("313920"), "US")
+	t.Insert([]byte("313930"), "US")
+	t.Insert([]byte("313940"), "US")
+	t.Insert([]byte("313950"), "US")
+	t.Insert([]byte("313960"), "US")
+	t.Insert([]byte("313970"), "US")
+	t.Insert([]byte("313990"), "US")
 	t.Insert([]byte("314"), "US")
 	t.Insert([]byte("315"), "US")
 	t.Insert([]byte("316"), "US")
 	t.Insert([]byte("330"), "PR")
 	t.Insert([]byte("332"), "VI")
 	t.Insert([]byte("334"), "MX")
-	t.Insert([]byte("338"), "JM")
-	t.Insert([]byte("3401"), "GP")
-	t.Insert([]byte("3402"), "GP")
-	t.Insert([]byte("3403"), "GP")
-	t.Insert([]byte("3408"), "GP")
-	t.Insert([]byte("34010"), "GP")
-	t.Insert([]byte("34011"), "GF")
-	t.Insert([]byte("34012"), "MQ")
-	t.Insert([]byte("34020"), "GP")
+	t.Insert([]byte("3385"), "LC")
+	t.Insert([]byte("33850"), "TC")
+	t.Insert([]byte("33880"), "JM")
+	t.Insert([]byte("338110"), "JM")
+	t.Insert([]byte("338180"), "JM")
+	t.Insert([]byte("340"), "GP")
 	t.Insert([]byte("342"), "BB")
 	t.Insert([]byte("344"), "AG")
 	t.Insert([]byte("346"), "KY")
@@ -132,7 +393,20 @@ func getE212() *iradix.Tree {
 	t.Insert([]byte("356"), "KN")
 	t.Insert([]byte("358"), "LC")
 	t.Insert([]byte("360"), "VC")
-	t.Insert([]byte("362"), "CW")
+	t.Insert([]byte("36231"), "BQ")
+	t.Insert([]byte("36233"), "CW")
+	t.Insert([]byte("36251"), "SX")
+	t.Insert([]byte("36254"), "CW")
+	t.Insert([]byte("36259"), "BQ")
+	t.Insert([]byte("36260"), "BQ")
+	t.Insert([]byte("36263"), "CW")
+	t.Insert([]byte("36268"), "CW")
+	t.Insert([]byte("36269"), "CW")
+	t.Insert([]byte("36274"), "CW")
+	t.Insert([]byte("36276"), "BQ")
+	t.Insert([]byte("36278"), "BQ")
+	t.Insert([]byte("36291"), "CW")
+	t.Insert([]byte("36294"), "CW")
 	t.Insert([]byte("363"), "AW")
 	t.Insert([]byte("364"), "BS")
 	t.Insert([]byte("365"), "AI")
@@ -161,7 +435,30 @@ func getE212() *iradix.Tree {
 	t.Insert([]byte("421"), "YE")
 	t.Insert([]byte("422"), "OM")
 	t.Insert([]byte("424"), "AE")
-	t.Insert([]byte("425"), "IL")
+	t.Insert([]byte("4251"), "IL")
+	t.Insert([]byte("4252"), "IL")
+	t.Insert([]byte("4253"), "IL")
+	t.Insert([]byte("4254"), "IL")
+	t.Insert([]byte("4255"), "PS")
+	t.Insert([]byte("4256"), "PS")
+	t.Insert([]byte("4257"), "IL")
+	t.Insert([]byte("4258"), "IL")
+	t.Insert([]byte("4259"), "IL")
+	t.Insert([]byte("42510"), "IL")
+	t.Insert([]byte("42512"), "IL")
+	t.Insert([]byte("42516"), "IL")
+	t.Insert([]byte("42518"), "IL")
+	t.Insert([]byte("42519"), "IL")
+	t.Insert([]byte("42520"), "IL")
+	t.Insert([]byte("42521"), "IL")
+	t.Insert([]byte("42522"), "IL")
+	t.Insert([]byte("42523"), "IL")
+	t.Insert([]byte("42524"), "IL")
+	t.Insert([]byte("42525"), "IL")
+	t.Insert([]byte("42526"), "IL")
+	t.Insert([]byte("42527"), "IL")
+	t.Insert([]byte("42528"), "IL")
+	t.Insert([]byte("42529"), "IL")
 	t.Insert([]byte("426"), "BH")
 	t.Insert([]byte("427"), "QA")
 	t.Insert([]byte("428"), "MN")
@@ -184,7 +481,7 @@ func getE212() *iradix.Tree {
 	t.Insert([]byte("460"), "CN")
 	t.Insert([]byte("461"), "CN")
 	t.Insert([]byte("466"), "TW")
-	t.Insert([]byte("467"), "KR")
+	t.Insert([]byte("467"), "KP")
 	t.Insert([]byte("470"), "BD")
 	t.Insert([]byte("472"), "MV")
 	t.Insert([]byte("502"), "MY")
@@ -201,9 +498,7 @@ func getE212() *iradix.Tree {
 	t.Insert([]byte("539"), "TO")
 	t.Insert([]byte("540"), "SB")
 	t.Insert([]byte("541"), "VU")
-	t.Insert([]byte("5421"), "FJ")
-	t.Insert([]byte("5422"), "NR")
-	t.Insert([]byte("5423"), "FJ")
+	t.Insert([]byte("542"), "FJ")
 	t.Insert([]byte("543"), "WF")
 	t.Insert([]byte("544"), "AS")
 	t.Insert([]byte("545"), "KI")
@@ -261,7 +556,12 @@ func getE212() *iradix.Tree {
 	t.Insert([]byte("643"), "MZ")
 	t.Insert([]byte("645"), "ZM")
 	t.Insert([]byte("646"), "MG")
-	t.Insert([]byte("647"), "RE")
+	t.Insert([]byte("6470"), "RE")
+	t.Insert([]byte("6471"), "YT")
+	t.Insert([]byte("6472"), "YT")
+	t.Insert([]byte("6473"), "RE")
+	t.Insert([]byte("6474"), "RE")
+	t.Insert([]byte("64710"), "RE")
 	t.Insert([]byte("648"), "ZW")
 	t.Insert([]byte("649"), "NA")
 	t.Insert([]byte("650"), "MW")
@@ -315,63 +615,62 @@ var OperatorMap = MccMap{
 		16: {"GR", "Inter Telecom"},
 	},
 	204: MncMap{
-		1: {"NL", "RadioAccess Network Services"},
-		2: {"NL", "Tele2 Nederland B.V."},
+		0: {"NL", "Intovoice B.V."},
+		2: {"NL", "T-Mobile Netherlands B.V"},
 		3: {"NL", "Voiceworks B.V."},
 		4: {"NL", "Vodafone Libertel B.V."},
-		5: {"NL", "Elephant Talk Communications Premium Rate Services"},
-		6: {"NL", "Mundio Mobile (Netherlands) Ltd"},
-		7: {"NL", "Teleena (MVNE)"},
+		7: {"NL", "Tata Communications MOVE B.V."},
 		8: {"NL", "KPN Mobile The Netherlands B.V."},
 		9: {"NL", "Lycamobile Netherlands Limited"},
 		10: {"NL", "KPN B.V."},
-		11: {"NL", "VoipIT B.V."},
+		11: {"NL", "Greenet Netwerk B.V"},
 		12: {"NL", "KPN Mobile The Netherlands B.V."},
 		13: {"NL", "Unica Installatietechniek B.V."},
-		14: {"NL", "6GMOBILE B.V."},
+		14: {"NL", "Venus & Mercury Telecom"},
 		15: {"NL", "Ziggo B.V."},
 		16: {"NL", "T-Mobile Netherlands B.V"},
-		17: {"NL", "Intercity Mobile Communications B.V."},
-		18: {"NL", "UPC Nederland B.V."},
+		17: {"NL", "Lebara Ltd"},
+		18: {"NL", "Ziggo Services B.V."},
 		19: {"NL", "Mixe Communication Solutions B.V."},
 		20: {"NL", "T-Mobile Netherlands B.V"},
 		21: {"NL", "ProRail B.V."},
 		22: {"NL", "Ministerie van Defensie"},
-		23: {"NL", "Wyless Nederland B.V."},
-		24: {"NL", "Private Mobility Nederland B.V."},
+		23: {"NL", "KORE Wireless Nederland B.V."},
+		24: {"NL", "PM Factory B.V."},
 		25: {"NL", "CapX B.V."},
 		26: {"NL", "SpeakUp B.V."},
-		27: {"NL", "Breezz Nederland B.V."},
+		27: {"NL", "L-Mobi Mobile B.V."},
 		28: {"NL", "Lancelot B.V."},
-		29: {"NL", "Private Mobile Ltd"},
-		60: {"NL", "Nextgen Mobile Ltd"},
-		61: {"NL", "BodyTrace Netherlands B.V."},
-		62: {"NL", "Voxbone mobile"},
+		29: {"NL", "Tismi B.V."},
+		30: {"NL", "ASpider Solutions Nederland B.V."},
+		32: {"NL", "Cubic Telecom Limited"},
+		33: {"NL", "Truphone B.V."},
+		61: {"NL", "Alcadis B.V."},
+		62: {"NL", "RGTN Wholesale Netherlands B.V."},
+		63: {"NL", "Messagebird BV"},
 		64: {"NL", "Zetacom B.V."},
-		65: {"NL", "AGMS Netherlands B.V."},
 		66: {"NL", "Utility Connect B.V."},
-		67: {"NL", "Koning en Hartman B.V."},
-		68: {"NL", "Roamware (Netherlands) B.V."},
 		69: {"NL", "KPN Mobile The Netherlands B.V."},
+		91: {"NL", "Enexis Netbeheer B.V."},
 	},
 	206: MncMap{
 		1: {"BE", "Belgacom Mobile"},
 		2: {"BE", "Infrabel"},
+		3: {"BE", "Citymesh NV"},
+		4: {"BE", "Proximus/Orange Belgium"},
 		5: {"BE", "Telenet"},
 		6: {"BE", "Lycamobile sprl"},
 		7: {"BE", "Mundio Mobile Belgium nv"},
 		8: {"BE", "Nethys"},
 		10: {"BE", "Orange S.A."},
 		20: {"BE", "Telenet"},
-		25: {"BE", "Voyacom SPRL"},
+		25: {"BE", "Dense Air Belgium SPRL"},
 		28: {"BE", "BICS"},
 		30: {"BE", "Unleashed NV"},
-		33: {"BE", "Ericsson NV"},
-		40: {"BE", "JOIN Experience (Belgium)"},
-		50: {"BE", "IP Nexia"},
+		34: {"BE", "Dense Air Belgium SPRL"},
 	},
 	208: MncMap{
-		1: {"MC", "Orange S.A."},
+		1: {"FR", "Orange S.A."},
 		2: {"FR", "Orange S.A."},
 		3: {"FR", "MobiquiThings"},
 		4: {"FR", "Societe d'ingenierie systeme telecom et reseaux"},
@@ -380,32 +679,66 @@ var OperatorMap = MccMap{
 		7: {"FR", "Globalstar Europe"},
 		8: {"FR", "Altice"},
 		9: {"FR", "Altice"},
-		10: {"MC", "Altice"},
+		10: {"FR", "Altice"},
 		11: {"FR", "Altice"},
+		12: {"FR", "Truphone France"},
 		13: {"FR", "Altice"},
 		14: {"FR", "SNCF Réseau"},
-		15: {"FR", "Iliad"},
-		16: {"FR", "Iliad"},
+		15: {"FR", "Free Mobile"},
+		16: {"FR", "Free Mobile"},
 		17: {"FR", "Local Exchange Global Operation Services"},
-		20: {"MC", "Bouygues Telecom"},
+		19: {"FR", "Haute-Garonne numérique"},
+		20: {"FR", "Bouygues Telecom"},
 		21: {"FR", "Bouygues Telecom"},
 		22: {"FR", "Transatel"},
-		24: {"FR", "MobiquiThings"},
+		23: {"FR", "Syndicat mixte ouvert Charente Numérique"},
+		24: {"FR", "Sierra Wireless"},
 		25: {"FR", "LycaMobile"},
-		26: {"FR", "Euro-Information Telecom SAS"},
+		26: {"FR", "Bouygues Telecom - Distribution"},
 		27: {"FR", "Coriolis Telecom"},
-		28: {"FR", "Airbus Defence and Space SAS"},
+		28: {"FR", "Airmob Infra Full"},
+		29: {"FR", "Cubic télécom France"},
 		30: {"FR", "Syma Mobile"},
 		31: {"FR", "Mundio Mobile"},
+		32: {"FR", "Orange S.A."},
+		33: {"FR", "Département des Pyrénées-Atlantiques"},
+		34: {"FR", "Cellhire France"},
+		35: {"FR", "Free Mobile"},
+		36: {"FR", "Free Mobile"},
+		37: {"FR", "IP Directions"},
+		38: {"FR", "Lebara France Ltd"},
+		39: {"FR", "Netwo"},
+		86: {"FR", "SEM@FOR77"},
+		87: {"FR", "Airbus defence and space SAS"},
 		88: {"FR", "Bouygues Telecom"},
+		89: {"FR", "Hub One"},
 		91: {"FR", "Orange S.A."},
 		94: {"FR", "Halys"},
+		96: {"FR", "Région Bourgogne-Franche-Comté"},
+		500: {"FR", "EDF"},
+		501: {"FR", "Butachimie"},
+		502: {"FR", "EDF"},
+		700: {"FR", "Weaccess group"},
+		701: {"FR", "GIP Vendée numérique"},
+		702: {"FR", "17-Numerique"},
+		703: {"FR", "Nivertel"},
+		704: {"FR", "Axione Limousin"},
+		705: {"FR", "Hautes-Pyrénées Numérique"},
+		706: {"FR", "Tours Métropole Numérique"},
+		707: {"FR", "Sartel THD"},
+		708: {"FR", "Melis@ territoires ruraux"},
+		709: {"FR", "Quimper communauté télécom"},
+		710: {"FR", "Losange"},
+		711: {"FR", "Nomotech"},
+		712: {"FR", "Syndicat Audois d'énergies et du Numérique"},
+		713: {"FR", "SD NUM SAS"},
+		714: {"FR", "Département de l'Isère"},
 	},
 	212: MncMap{
 		10: {"MC", "Monaco Telecom"},
 	},
 	213: MncMap{
-		3: {"AD", "Servei De Tele. DAndorra"},
+		3: {"AD", "Andorra Telecom"},
 	},
 	214: MncMap{
 		1: {"ES", "Vodafone Spain"},
@@ -419,36 +752,37 @@ var OperatorMap = MccMap{
 		9: {"ES", "Orange Espagne S.A.U"},
 		10: {"ES", "ZINNIA TELECOMUNICACIONES, S.L.U."},
 		11: {"ES", "TELECOM CASTILLA-LA MANCHA, S.A."},
-		12: {"ES", "SAC CONVERGENT AGGREGATION SERVICES, S.L.U."},
-		16: {"ES", "Telecable de Asturias S.A.U."},
+		12: {"ES", "VENUS MOVIL, S.L. UNIPERSONAL"},
+		13: {"ES", "SYMA MOBILE ESPAÑA, S.L."},
+		14: {"ES", "AVATEL MÓVIL, S.L.U."},
+		16: {"ES", "R Cable y Telecomunicaciones Galicia S.A."},
 		17: {"ES", "R Cable y Telecomunicaciones Galicia S.A."},
 		19: {"ES", "Orange España Virtual Sl."},
-		21: {"ES", "Orange Espagne S.A.U"},
+		21: {"ES", "Orange Espagne S.A.U."},
 		22: {"ES", "Best Spain Telecom"},
-		23: {"ES", "Barablu Móvil España"},
-		24: {"ES", "Eroski Móvil España"},
+		23: {"ES", "Xfera Moviles S.A.U."},
+		24: {"ES", "VODAFONE ESPAÑA, S.A.U."},
 		25: {"ES", "LycaMobile S.L."},
 		26: {"ES", "Lleida Networks Serveis Telemátics, SL"},
 		27: {"ES", "SCN Truphone, S.L."},
 		28: {"ES", "Consorcio de Telecomunicaciones Avanzadas, S.A."},
-		29: {"ES", "NEO-SKY 2002, S.A."},
-		30: {"ES", "Compatel Limited"},
+		29: {"ES", "Xfera Moviles S.A.U."},
 		31: {"ES", "Red Digital De Telecomunicaciones de las Islas Baleares, S.L."},
-		32: {"ES", "Telefónica Móviles España"},
-		33: {"ES", "EURONA WIRELESS TELECOM, S.A."},
+		33: {"ES", "Xfera Móviles, S.A.U."},
 		34: {"ES", "Aire Networks del Mediterráneo, S.L.U."},
 		35: {"ES", "INGENIUM OUTSOURCING SERVICES, S.L."},
-		36: {"ES", "OPEN CABLE TELECOMUNICACIONES, S.L."},
+		36: {"ES", "ALAI OPERADOR DE TELECOMUNICACIONES, S.L"},
 		37: {"ES", "Vodafone Spain"},
+		38: {"ES", "Telefónica Móviles España, S.A.U."},
 		51: {"ES", "Administrador de Infraestructuras Ferroviarias"},
 	},
 	216: MncMap{
 		1: {"HU", "Telenor Magyarország Zrt."},
 		2: {"HU", "MVM Net Ltd."},
-		4: {"HU", "Invitech Solutions"},
+		3: {"HU", "DIGI Telecommunication Ltd."},
 		30: {"HU", "Magyar Telekom Plc"},
 		70: {"HU", "Vodafone Magyarország Zrt."},
-		71: {"HU", "UPC Hungary Ltd."},
+		71: {"HU", "Vodafone Magyarország Zrt."},
 		99: {"HU", "Magyar Államvasutak"},
 	},
 	218: MncMap{
@@ -458,28 +792,33 @@ var OperatorMap = MccMap{
 	},
 	219: MncMap{
 		1: {"HR", "T-Hrvatski Telekom"},
-		2: {"HR", "Tele2"},
-		10: {"HR", "Vipnet"},
+		2: {"HR", "Telemach"},
+		4: {"HR", "NTH Mobile d.o.o."},
+		10: {"HR", "A1 Hrvatska"},
 		12: {"HR", "TELE FOCUS d.o.o."},
+		20: {"HR", "T-Hrvatski Telekom"},
 	},
 	220: MncMap{
 		1: {"RS", "Telenor Serbia"},
 		3: {"RS", "Telekom Srbija"},
-		5: {"RS", "VIP Mobile"},
+		5: {"RS", "A1 Srbija d.o.o."},
 		7: {"RS", "Orion Telekom"},
-		9: {"RS", "MUNDIO MOBILE d.o.o."},
 		11: {"RS", "GLOBALTEL d.o.o."},
+		20: {"RS", "Vip Mobile"},
+		21: {"RS", "Infrastruktura železnice Srbije a.d."},
 	},
 	221: MncMap{
 		1: {"XK", "Telecom of Kosovo J.S.C."},
 		2: {"XK", "IPKO"},
 		6: {"XK", "Dardaphone.Net LLC"},
+		7: {"XK", "Dukagjini Telecommunications LLC"},
 	},
 	222: MncMap{
-		1: {"IT", "Telecom Italia S.p.A"},
+		1: {"IT", "Telecom Italia S.p.A."},
 		4: {"IT", ""},
 		5: {"IT", ""},
 		6: {"IT", "Vodafone Italia S.p.A."},
+		7: {"IT", "Noverca"},
 		8: {"IT", "Fastweb S.p.A."},
 		10: {"IT", "Vodafone Italia S.p.A."},
 		30: {"IT", "Rete Ferroviaria Italiana"},
@@ -490,10 +829,15 @@ var OperatorMap = MccMap{
 		37: {"IT", "Wind Tre"},
 		38: {"IT", "Linkem S.p.A."},
 		39: {"IT", "SMS Italia S.r.l."},
+		41: {"IT", "GO internet S.p.A."},
 		43: {"IT", "Telecom Italia S.p.A."},
-		47: {"IT", "Tiscali S.p.A."},
+		47: {"IT", "Fastweb S.p.A."},
 		48: {"IT", "Telecom Italia S.p.A."},
+		49: {"IT", "Welcome Italia S.p.A."},
 		50: {"IT", "Iliad Italia"},
+		53: {"IT", "COOP Voce"},
+		54: {"IT", ""},
+		56: {"IT", "Mass Response GmbH"},
 		88: {"IT", "Wind Tre"},
 		99: {"IT", "Wind Tre"},
 	},
@@ -506,25 +850,34 @@ var OperatorMap = MccMap{
 		11: {"RO", "Enigma-System"},
 		15: {"RO", "Idilis"},
 		16: {"RO", "Lycamobile Romania"},
+		19: {"RO", "Căile Ferate Române"},
 	},
 	228: MncMap{
 		1: {"CH", "Swisscom AG"},
 		2: {"CH", "Sunrise Communications AG"},
 		3: {"CH", "Salt Mobile SA"},
 		6: {"CH", "SBB AG"},
-		8: {"CH", "TelCommunication Services AG"},
+		8: {"CH", "Sunrise Communications AG"},
 		9: {"CH", "Comfone AG"},
-		10: {"CH", "Stadt Polizei Zürich"},
 		11: {"CH", "Swisscom Broadcast AG"},
 		51: {"CH", "relario AG"},
-		53: {"CH", "UPC Schweiz GmbH"},
+		53: {"CH", "Sunrise UPC GmbH"},
 		54: {"CH", "Lycamobile AG"},
 		55: {"CH", "WeMobile SA"},
 		57: {"CH", "Mitto AG"},
 		58: {"CH", "Beeone Communications SA"},
+		59: {"CH", "Mundio Mobile Limited"},
 		60: {"CH", "Sunrise Communications AG"},
-		61: {"CH", "Compatel Ltd."},
-		99: {"CH", "Swisscom Broadcast AG"},
+		62: {"CH", "Telecom26 AG"},
+		63: {"CH", "Fink Telecom Services"},
+		64: {"CH", "Nth AG"},
+		65: {"CH", "Nexphone AG"},
+		66: {"CH", "Inovia Services SA"},
+		67: {"CH", "Datatrade Managed AG"},
+		68: {"CH", "Intellico AG"},
+		69: {"CH", "MTEL Schweiz GmbH"},
+		70: {"CH", "Tismi BV"},
+		98: {"CH", "Etablissement Cantonal d'Assurance"},
 	},
 	230: MncMap{
 		1: {"CZ", "T-Mobile Czech Republic"},
@@ -532,10 +885,11 @@ var OperatorMap = MccMap{
 		3: {"CZ", "Vodafone Czech Republic"},
 		4: {"CZ", "Nordic Telecom s.r.o."},
 		5: {"CZ", "PODA a.s."},
+		6: {"CZ", "Nordic Telecom 5G a.s."},
+		7: {"CZ", "T-Mobile Czech Republic"},
 		8: {"CZ", "Compatel s.r.o."},
-		9: {"CZ", "Mundio Distribution Czech Republic s.r.o."},
+		9: {"CZ", "Uniphone, s.r.o."},
 		98: {"CZ", "Správa železniční dopravní cesty, s.o."},
-		99: {"CZ", "Vodafone Czech Republic"},
 	},
 	231: MncMap{
 		1: {"SK", "Orange Slovensko"},
@@ -543,16 +897,18 @@ var OperatorMap = MccMap{
 		3: {"SK", "SWAN Mobile, a.s."},
 		4: {"SK", "Slovak Telekom"},
 		5: {"SK", "Orange Slovensko"},
-		6: {"SK", "Telefónica O2 Slovakia"},
-		7: {"SK", "Towercom, a. s."},
-		8: {"SK", "IPfon, s.r.o."},
+		6: {"SK", "O2 Slovakia"},
+		7: {"SK", "Orange Slovensko"},
+		8: {"SK", "Uniphone, s.r.o."},
+		9: {"SK", "DSI DATA, a.s."},
+		10: {"SK", "HMZ RÁDIOKOMUNIKÁCIE, spol. s r.o."},
 		99: {"SK", "Železnice Slovenskej Republiky"},
 	},
 	232: MncMap{
 		1: {"AT", "A1 Telekom Austria"},
 		2: {"AT", "A1 Telekom Austria"},
-		3: {"AT", "T-Mobile Austria"},
-		4: {"AT", "T-Mobile Austria Gmbh"},
+		3: {"AT", "T-Mobile Austria GmbH"},
+		4: {"AT", "T-Mobile Austria GmbH"},
 		5: {"AT", "Hutchison Drei Austria"},
 		7: {"AT", "T-Mobile Austria"},
 		8: {"AT", "Lycamobile Austria"},
@@ -560,17 +916,19 @@ var OperatorMap = MccMap{
 		10: {"AT", "Hutchison Drei Austria"},
 		11: {"AT", "A1 Telekom Austria"},
 		12: {"AT", "A1 Telekom Austria"},
-		13: {"AT", "UPC Austria"},
+		13: {"AT", "T-Mobile Austria GmbH"},
 		14: {"AT", "Hutchison Drei Austria"},
 		15: {"AT", "Mundio Mobile Austria"},
 		16: {"AT", "Hutchison Drei Austria"},
 		17: {"AT", "MASS Response Service GmbH"},
 		18: {"AT", "smartspace GmbH"},
-		19: {"AT", "Tele2 Telecommunication GmbH"},
+		19: {"AT", "Hutchison Drei Austria"},
 		20: {"AT", "MTEL Austrija GmbH"},
 		21: {"AT", "Salzburg AG für Energie, Verkehr und Telekommunikation"},
 		22: {"AT", "Plintron Austria Limited"},
-		23: {"AT", "T-Mobile Austria GmbH"},
+		25: {"AT", "Holding Graz Kommunale Dienstleistungen GmbH"},
+		26: {"AT", "LIWEST Kabelmedien GmbH"},
+		27: {"AT", "TISMI B.V."},
 		91: {"AT", "ÖBB"},
 		92: {"AT", "ArgoNET GmbH"},
 	},
@@ -586,10 +944,9 @@ var OperatorMap = MccMap{
 		11: {"GB", "Telefónica Europe"},
 		12: {"GB", "Network Rail Infrastructure Ltd"},
 		13: {"GB", "Network Rail Infrastructure Ltd"},
-		14: {"GB", "Hay Systems Ltd"},
+		14: {"GB", "Link Mobility UK Ltd"},
 		15: {"GB", "Vodafone"},
 		16: {"GB", "TalkTalk Communications Limited"},
-		17: {"GB", "FleXtel Limited"},
 		18: {"GB", "Cloud9"},
 		19: {"GB", "Teleware plc"},
 		20: {"GB", "Hutchison 3G UK Ltd"},
@@ -598,7 +955,7 @@ var OperatorMap = MccMap{
 		24: {"GB", "Stour Marine Limited"},
 		25: {"GB", "Truphone"},
 		26: {"GB", "Lycamobile UK Limited"},
-		27: {"GB", "Teleena UK Limited"},
+		27: {"GB", "Tata Communications Move UK Ltd"},
 		28: {"GB", "Marathon Telecom Limited"},
 		29: {"GB", "(aq) Limited"},
 		30: {"GB", "EE"},
@@ -613,17 +970,18 @@ var OperatorMap = MccMap{
 		50: {"GB", "JT Group Limited"},
 		51: {"GB", "UK Broadband Limited"},
 		52: {"GB", "Shyam Telecom UK Ltd"},
-		53: {"GB", "Limitless Mobile Ltd"},
 		54: {"GB", "The Carphone Warehouse Limited"},
 		55: {"GB", "Sure (Guernsey) Limited"},
-		56: {"GB", "CESG"},
+		56: {"GB", "National Cyber Security Centre"},
 		57: {"GB", "Sky UK Limited"},
 		58: {"GB", "Manx Telecom"},
-		59: {"GB", "Limitless Mobile Ltd"},
-		70: {"GB", "AMSUK Ltd."},
 		71: {"GB", "Home Office"},
 		72: {"GB", "Hanhaa Limited"},
+		73: {"GB", "Bluewave Communications Ltd"},
+		74: {"GB", "Pareteum Europe B.V."},
+		75: {"GB", "Mass Response Service GmbH"},
 		76: {"GB", "BT Group"},
+		77: {"GB", "Vodafone United Kingdom"},
 		78: {"GB", "Airwave Solutions Ltd"},
 		86: {"GB", "EE"},
 	},
@@ -632,6 +990,9 @@ var OperatorMap = MccMap{
 		1: {"GB", "EE"},
 		2: {"GB", "EE"},
 		3: {"GB", "UK Broadband Limited"},
+		4: {"GB", "University of Strathclyde"},
+		6: {"GB", "University of Strathclyde"},
+		7: {"GB", "University of Strathclyde"},
 		77: {"GB", "BT Group"},
 		88: {"GB", "Telet Research (N.I.) Limited"},
 		91: {"GB", "Vodafone United Kingdom"},
@@ -642,7 +1003,7 @@ var OperatorMap = MccMap{
 		1: {"DK", "TDC A/S"},
 		2: {"DK", "Telenor Denmark"},
 		3: {"DK", "Syniverse Technologies"},
-		4: {"DK", "NextGen Mobile Ltd T/A CardBoardFish"},
+		4: {"DK", "Nexcon.io ApS"},
 		5: {"DK", "Dansk Beredskabskommunikation A/S"},
 		6: {"DK", "Hi3G Denmark ApS"},
 		8: {"DK", "Voxbone mobile"},
@@ -652,8 +1013,9 @@ var OperatorMap = MccMap{
 		12: {"DK", "Lycamobile Denmark Ltd"},
 		13: {"DK", "Compatel Limited"},
 		14: {"DK", "Monty UK Global Limited"},
-		15: {"DK", "Ice Danmark ApS"},
+		15: {"DK", "Cibicom"},
 		16: {"DK", "Tismi B.V."},
+		17: {"DK", "Gotanet AB"},
 		18: {"DK", "Cubic Telecom"},
 		20: {"DK", "Telia"},
 		23: {"DK", "Banedanmark"},
@@ -663,12 +1025,13 @@ var OperatorMap = MccMap{
 		42: {"DK", "Greenwave Mobile IoT ApS"},
 		66: {"DK", "TT-Netværket P/S"},
 		73: {"DK", "Onomondo ApS"},
-		77: {"DK", "Telenor Denmark"},
+		88: {"DK", "Cobira ApS"},
+		96: {"DK", "Telia Danmark"},
 	},
 	240: MncMap{
-		1: {"SE", "TeliaSonera Sverige AB"},
+		1: {"SE", "Telia Sverige AB"},
 		2: {"SE", "HI3G Access AB"},
-		3: {"SE", "Netett Sverige AB"},
+		3: {"SE", "Teracom Mobil AB"},
 		4: {"SE", "3G Infrastructure Services AB"},
 		5: {"SE", "Svenska UMTS-Nät AB"},
 		6: {"SE", "Telenor Sverige AB"},
@@ -677,14 +1040,14 @@ var OperatorMap = MccMap{
 		10: {"SE", "Tele2 Sverige AB"},
 		11: {"SE", "ComHem AB"},
 		12: {"SE", "Lycamobile Sweden Limited"},
-		13: {"SE", "Alltele Företag Sverige AB"},
-		14: {"SE", "Tele2 Business AB"},
-		15: {"SE", "Wireless Maingate Nordic AB"},
+		13: {"SE", "A3 Företag AB"},
+		14: {"SE", "Tele2 Sverige AB"},
+		15: {"SE", "Sierra Wireless Sweden AB"},
 		16: {"SE", "42 Telecom AB"},
 		17: {"SE", "Götalandsnätet AB"},
 		18: {"SE", "Generic Mobile Systems Sweden AB"},
 		19: {"SE", "Mundio Mobile (Sweden) Limited"},
-		20: {"SE", "Wireless Maingate Messaging Services AB"},
+		20: {"SE", "Sierra Wireless Messaging AB"},
 		21: {"SE", "Trafikverket ICT"},
 		22: {"SE", "EuTel AB"},
 		24: {"SE", "Net4Mobility HB"},
@@ -693,36 +1056,38 @@ var OperatorMap = MccMap{
 		27: {"SE", "GlobeTouch AB"},
 		28: {"SE", "LINK Mobile A/S"},
 		29: {"SE", "Mercury International Carrier Services"},
-		30: {"SE", "NextGen Mobile Ltd."},
 		31: {"SE", "RebTel Network AB"},
 		32: {"SE", "Compatel Limited"},
 		33: {"SE", "Mobile Arts AB"},
+		34: {"SE", "Trafikverket centralfunktion IT"},
 		35: {"SE", "42 Telecom LTD"},
 		36: {"SE", "interactive digital media GmbH"},
-		37: {"SE", "CLX Networks AB"},
+		37: {"SE", "Sinch Sweden AB"},
 		38: {"SE", "Voxbone mobile"},
-		39: {"SE", "Borderlight AB"},
-		40: {"SE", "North net connect AB"},
-		41: {"SE", "Shyam Telecom UK Ltd."},
+		39: {"SE", "Primlight AB"},
+		40: {"SE", "Netmore Group AB"},
+		41: {"SE", "Telenor Sverige AB"},
 		42: {"SE", "Telenor Connexion AB"},
 		43: {"SE", "MobiWeb Ltd."},
 		44: {"SE", "Telenabler AB"},
 		45: {"SE", "Spirius AB"},
 		46: {"SE", "SMS Provider Corp."},
 		47: {"SE", "Viatel Sweden AB"},
-		60: {"SE", "Telefonaktiebolaget LM Ericsson"},
-		61: {"SE", "MessageBird B.V."},
+		48: {"SE", "Tismi BV"},
+		49: {"SE", "Telia Sverige AB"},
+		63: {"SE", "Fink Telecom Services"},
 	},
 	242: MncMap{
 		1: {"NO", "Telenor Norge AS"},
-		2: {"NO", "TeliaSonera Norge AS"},
+		2: {"NO", "Telia Norge AS"},
 		6: {"NO", "ICE Norge AS"},
-		8: {"NO", "TDC Mobil AS"},
+		8: {"NO", "Telia Norge AS"},
 		9: {"NO", "Com4 AS"},
 		10: {"NO", "Norwegian Communications Authority"},
-		11: {"NO", "SystemNet AS"},
 		12: {"NO", "Telenor Norge AS"},
 		14: {"NO", "ICE Communication Norge AS"},
+		15: {"NO", "eRate Norway AS"},
+		16: {"NO", "Iristel Norway AS"},
 		20: {"NO", "Jernbaneverket AS"},
 		21: {"NO", "Jernbaneverket AS"},
 		22: {"NO", "Altibox AS"},
@@ -738,29 +1103,34 @@ var OperatorMap = MccMap{
 		7: {"FI", "Nokia Solutions and Networks Oy"},
 		8: {"FI", "Nokia Solutions and Networks Oy"},
 		9: {"FI", "Nokia Solutions and Networks Oy"},
-		10: {"FI", "Viestintävirasto"},
-		11: {"FI", "Viestintävirasto"},
+		10: {"FI", "Traficom"},
+		11: {"FI", "Traficom"},
 		12: {"FI", "DNA Oy"},
 		14: {"FI", "Ålands Telekommunikation Ab"},
+		15: {"FI", "Telit Wireless Solutions GmbH"},
+		16: {"FI", "Digita Oy"},
 		17: {"FI", "Liikennevirasto"},
+		19: {"FI", "Nettia Oy"},
+		20: {"FI", "Elisa Oyj"},
 		21: {"FI", "Elisa Oyj"},
+		24: {"FI", "Nord Connect UAB"},
+		25: {"FI", "Fortum Power and Heat Oy"},
 		26: {"FI", "Compatel Ltd"},
-		27: {"FI", "Teknologian tutkimuskeskus VTT Oy"},
-		28: {"FI", "Teknologian tutkimuskeskus VTT Oy"},
 		32: {"FI", "Voxbone SA"},
-		33: {"FI", "Virve Tuotteet ja Palvelut Oy"},
+		33: {"FI", "Suomen Turvallisuusverkko Oy"},
 		34: {"FI", "Bittium Wireless Oy"},
-		35: {"FI", "Ukkoverkot Oy"},
-		36: {"FI", "TeliaSonera Finland Oyj / Suomen Yhteisverkko Oy"},
+		35: {"FI", "Edzcom Oy"},
+		36: {"FI", "Telia Finland Oyj / Suomen Yhteisverkko Oy"},
 		37: {"FI", "Tismi BV"},
 		38: {"FI", "Nokia Solutions and Networks Oy"},
-		39: {"FI", "Nokia Solutions and Networks Oy"},
 		40: {"FI", "Nokia Solutions and Networks Oy"},
-		41: {"FI", "Nokia Solutions and Networks Oy"},
 		42: {"FI", "SMS Provider Corp."},
 		43: {"FI", "Telavox AB / Telavox Oy"},
-		44: {"FI", "Turun ammattikorkeakoulu Oy"},
-		91: {"FI", "TeliaSonera Finland Oyj"},
+		45: {"FI", "Suomen Turvallisuusverkko Oy"},
+		46: {"FI", "Suomen Turvallisuusverkko Oy"},
+		47: {"FI", "Suomen Turvallisuusverkko Oy"},
+		91: {"FI", "Telia Finland Oyj"},
+		95: {"FI", "Säteilyturvakeskus"},
 	},
 	246: MncMap{
 		1: {"LT", "Telia Lietuva"},
@@ -771,7 +1141,11 @@ var OperatorMap = MccMap{
 		6: {"LT", "UAB Mediafon"},
 		7: {"LT", "Compatel Ltd."},
 		8: {"LT", "Lietuvos radijo ir televizijos centras"},
-		9: {"LT", "Interactive Digital Media GmbH"},
+		11: {"LT", "DATASIM OU"},
+		12: {"LT", "Nord connect OU"},
+		13: {"LT", "Travel Communication SIA"},
+		14: {"LT", "Tismi BV"},
+		15: {"LT", "Esim telecom, UAB"},
 	},
 	247: MncMap{
 		1: {"LV", "Latvian Mobile Telephone"},
@@ -779,65 +1153,80 @@ var OperatorMap = MccMap{
 		3: {"LV", "Telekom Baltija"},
 		5: {"LV", "Bite Latvija"},
 		7: {"LV", "SIA \"MEGATEL\""},
+		8: {"LV", "SIA \"VENTAmobile\""},
 		9: {"LV", "Camel Mobile"},
+		10: {"LV", "Latvian Mobile Telephone"},
 	},
 	248: MncMap{
-		1: {"EE", "Estonian Mobile Telecom"},
+		1: {"EE", "Telia Eesti"},
 		2: {"EE", "Elisa Eesti"},
 		3: {"EE", "Tele2 Eesti"},
 		4: {"EE", "OY Top Connect"},
+		5: {"EE", "CSC Telecom Estonia OÜ"},
 		11: {"EE", "UAB Raystorm Eesti filiaal"},
+		12: {"EE", "Ntel Solutions OÜ"},
+		13: {"EE", "Telia Eesti AS"},
+		14: {"EE", "Estonian Crafts OÜ"},
+		16: {"EE", "SmartTel Plus OÜ"},
+		17: {"EE", "Baltergo OÜ"},
+		18: {"EE", "Cloud Communications OÜ"},
+		19: {"EE", "OkTelecom OÜ"},
+		20: {"EE", "DOTT Telecom OÜ"},
+		21: {"EE", "Tismi B.V."},
+		22: {"EE", "M2MConnect OÜ"},
+		24: {"EE", "Novametro OÜ"},
+		25: {"EE", "Eurofed OÜ"},
+		26: {"EE", "IT-Decision Telecom OÜ"},
 		71: {"EE", "Siseministeerium (Ministry of Interior)"},
 	},
 	250: MncMap{
 		1: {"RU", "Mobile TeleSystems"},
 		2: {"RU", "MegaFon PJSC"},
-		3: {"RU", "Nizhegorodskaya Cellular Communications"},
-		5: {"RU", "Yeniseytelecom"},
-		6: {"RU", "CJSC Saratov System of Cellular Communications"},
-		7: {"RU", "Zao SMARTS"},
 		8: {"RU", "CS \"VainahTelecom\""},
 		9: {"RU", "Khabarovsky Cellular Phone"},
 		11: {"RU", "Scartel"},
-		12: {"RU", ""},
-		15: {"RU", "SMARTS Ufa, SMARTS Uljanovsk"},
-		16: {"RU", "New Telephone Company"},
-		17: {"RU", "JSC Uralsvyazinform"},
+		16: {"RU", "Miatel"},
 		20: {"RU", "Tele2"},
 		21: {"RU", "JSC \"GlobalTel\""},
 		22: {"RU", "Vainakh Telecom"},
 		23: {"RU", "GTNT"},
+		26: {"RU", "VTB Mobile"},
+		27: {"RU", "Tattelecom"},
 		29: {"RU", "Iridium Communications"},
 		32: {"RU", "K-Telecom"},
 		33: {"RU", "Sevtelekom"},
 		34: {"RU", "Krymtelekom"},
 		35: {"RU", "EKATERINBURG-2000"},
-		38: {"RU", "Central Telecommunication Company"},
-		50: {"RU", "Bezlimitno.ru"},
-		54: {"RU", "Tattelecom"},
+		40: {"RU", "Voentelecom"},
+		45: {"RU", "PJSC New Mobile Communications"},
+		50: {"RU", "Sberbank-Telecom"},
+		59: {"RU", "NetbyNet"},
 		60: {"RU", "KTK Telecom"},
 		62: {"RU", "Tinkoff Mobile"},
+		96: {"RU", "K-Telecom"},
 		99: {"RU", "OJSC Vimpel-Communications"},
 	},
 	255: MncMap{
-		0: {"UA", "Interdnestrcom"},
-		1: {"UA", "PRJSC VF Ukraine"},
-		3: {"UA", "Kyivstar JSC"},
+		0: {"MD", "Interdnestrcom"},
+		1: {"UA", "PRJSC “VF Ukraine\""},
+		2: {"UA", "PRJSC “Kyivstar\""},
+		3: {"UA", "PRJSC “Kyivstar\""},
 		4: {"UA", "Intertelecom LLC"},
-		6: {"UA", "Turkcell"},
-		7: {"UA", "Trymob LLC"},
-		21: {"UA", "Telesystems of Ukraine"},
-		25: {"UA", "CST Invest"},
+		6: {"UA", "lifecell LLC"},
+		7: {"UA", "Trimob LLC"},
+		10: {"UA", "Atlantis Telecom LLC"},
+		21: {"UA", "PRJSC “Telesystems of Ukraine\""},
+		99: {"UA", "Phoenix"},
 	},
 	257: MncMap{
-		1: {"BY", ""},
+		1: {"BY", "A1 Belarus"},
 		2: {"BY", "Mobile TeleSystems"},
 		4: {"BY", "Belarusian Telecommunications Network"},
 		6: {"BY", "Belorussian Cloud Technologies"},
 	},
 	259: MncMap{
 		1: {"MD", "Orange Moldova"},
-		2: {"MD", ""},
+		2: {"MD", "Moldcell"},
 		3: {"MD", "Moldtelecom"},
 		5: {"MD", "Moldtelecom"},
 		15: {"MD", "Interdnestrcom"},
@@ -846,37 +1235,43 @@ var OperatorMap = MccMap{
 	260: MncMap{
 		1: {"PL", "Polkomtel Sp. z o.o."},
 		2: {"PL", "T-Mobile Polska S.A."},
-		3: {"PL", "Polska Telefonia Komórkowa Centertel Sp. z o.o."},
+		3: {"PL", "Orange Polska S.A."},
 		6: {"PL", "P4 Sp. z o.o."},
 		7: {"PL", "Netia S.A."},
 		9: {"PL", "Lycamobile Sp. z o.o."},
 		10: {"PL", "T-Mobile Polska S.A."},
-		11: {"PL", "Nordisk Polska Sp. z o.o."},
+		11: {"PL", "Polkomtel Sp. z o.o."},
 		12: {"PL", "Cyfrowy Polsat S.A."},
 		13: {"PL", "Move Telecom S.A."},
-		15: {"PL", "Aero 2 Sp. z o.o."},
-		16: {"PL", "Aero 2 Sp. z o.o."},
-		17: {"PL", "Aero 2 Sp. z o.o."},
+		14: {"PL", "Telco Leaders Ltd"},
+		15: {"PL", "Polkomtel Sp. z o.o."},
+		16: {"PL", "Polkomtel Sp. z o.o."},
+		17: {"PL", "Polkomtel Sp. z o.o."},
 		18: {"PL", "AMD Telecom S.A."},
-		22: {"PL", "Arcomm Sp. z o.o."},
+		19: {"PL", "SIA NetBalt"},
+		20: {"PL", "TISMI B.V."},
+		21: {"PL", "private networks"},
+		22: {"PL", "Twilio Ireland Limited"},
+		23: {"PL", "PGE Systemy S.A."},
 		24: {"PL", "IT Partners Telco Sp. z o.o."},
+		25: {"PL", "Claude ICT Poland Sp. z o.o."},
+		26: {"PL", "Vonage B.V."},
+		27: {"PL", "SIA Ntel Solutions"},
+		28: {"PL", "CrossMobile Sp. z o.o."},
 		32: {"PL", "Compatel Limited"},
 		33: {"PL", "Truphone Poland Sp. z o.o."},
 		34: {"PL", "T-Mobile Polska S.A."},
 		35: {"PL", "PKP Polskie Linie Kolejowe S.A."},
-		37: {"PL", "NEXTGEN MOBILE LTD"},
-		38: {"PL", "CALLFREEDOM Sp. z o.o."},
 		39: {"PL", "VOXBONE SA"},
-		40: {"PL", "Interactive Digital Media GmbH"},
 		41: {"PL", "EZ PHONE MOBILE Sp. z o.o."},
 		42: {"PL", "MobiWeb Telecom Limited"},
 		43: {"PL", "Smart Idea International Sp. z o.o."},
-		44: {"PL", "Rebtel Poland Sp. z o.o."},
 		45: {"PL", "Virgin Mobile Polska Sp. z o.o."},
-		46: {"PL", "Terra Telekom Sp. z o.o."},
 		47: {"PL", "SMShighway Limited"},
 		48: {"PL", "AGILE TELECOM S.P.A."},
 		49: {"PL", "Messagebird B.V."},
+		90: {"PL", "Polska Spółka Gazownictwa Sp. z o.o."},
+		97: {"PL", "Politechnika Łódzka Uczelniane Centrum Informatyczne"},
 	},
 	262: MncMap{
 		1: {"DE", "Telekom Deutschland GmbH"},
@@ -890,50 +1285,57 @@ var OperatorMap = MccMap{
 		10: {"DE", "DB Netz AG"},
 		11: {"DE", "Telefónica Germany GmbH & Co. oHG"},
 		12: {"DE", "sipgate GmbH"},
+		13: {"DE", "Bundesamt für Ausrüstung, Informationstechnik und Nutzung der Bundeswehr"},
+		14: {"DE", "Lebara Limited"},
 		15: {"DE", ""},
 		17: {"DE", "Telefónica Germany GmbH & Co. oHG"},
 		18: {"DE", "NetCologne"},
-		19: {"DE", "Inquam Deutschland"},
+		19: {"DE", "Alliander AG"},
 		20: {"DE", "Voiceworks GmbH"},
 		21: {"DE", "Multiconnect GmbH"},
 		22: {"DE", "sipgate Wireless GmbH"},
 		23: {"DE", "Drillisch Online AG"},
-		33: {"DE", "sipgate GmbH"},
+		24: {"DE", "TelcoVillage GmbH"},
 		42: {"DE", "Chaos Computer Club"},
 		43: {"DE", "Lycamobile"},
 		60: {"DE", "DB Telematik"},
+		70: {"DE", "BDBOS"},
+		71: {"DE", "GSMK"},
 		72: {"DE", "Ericsson GmbH"},
-		73: {"DE", "Xantaro Deutschland GmbH"},
-		74: {"DE", "Qualcomm CDMA Technologies GmbH"},
-		75: {"DE", "Core Network Dynamics GmbH"},
+		73: {"DE", "Nokia"},
+		74: {"DE", "Ericsson GmbH"},
+		76: {"DE", "BDBOS"},
 		77: {"DE", "Telefónica Germany GmbH & Co. oHG"},
 		78: {"DE", "Telekom Deutschland GmbH"},
-		92: {"DE", "Nash Technologies"},
+		98: {"DE", "private networks"},
 	},
 	266: MncMap{
 		1: {"GI", "Gibtelecom"},
-		9: {"GI", "Eazitelecom"},
+		3: {"GI", "GibFibre Ltd"},
 	},
 	268: MncMap{
 		1: {"PT", "Vodafone Portugal"},
-		2: {"PT", "Telecomunicações Móveis Nacionais"},
 		3: {"PT", "NOS Comunicações"},
 		4: {"PT", "LycaMobile"},
-		6: {"PT", "Telecomunicações Móveis Nacionais"},
-		7: {"PT", "Mundio Mobile (Portugal) Limited"},
+		6: {"PT", "MEO - Serviços de Comunicações e Multimédia, S.A."},
+		8: {"PT", "MEO - Serviços de Comunicações e Multimédia, S.A."},
 		11: {"PT", "Compatel, Limited"},
 		12: {"PT", "Infraestruturas de Portugal, S.A."},
 		13: {"PT", "G9Telecom, S.A."},
-		80: {"PT", "Telecomunicações Móveis Nacionais"},
+		80: {"PT", "MEO - Serviços de Comunicações e Multimédia, S.A."},
+		91: {"PT", "Vodafone Portugal"},
+		93: {"PT", "NOS Comunicações"},
 	},
 	270: MncMap{
 		1: {"LU", "POST Luxembourg"},
 		2: {"LU", "MTX Connect S.a.r.l."},
+		5: {"LU", "Luxembourg Online S.A."},
 		7: {"LU", "Bouygues Telecom S.A."},
 		10: {"LU", "Blue Communications"},
+		71: {"LU", "Société Nationale des Chemins de Fer Luxembourgeois"},
 		77: {"LU", "Tango SA"},
 		78: {"LU", "Interactive digital media GmbH"},
-		79: {"LU", "Mitto A.G."},
+		79: {"LU", "Mitto AG"},
 		80: {"LU", "Syniverse Technologies S.à r.l."},
 		81: {"LU", "E-Lux Mobile Telecommunication S.A."},
 		99: {"LU", "Orange S.A."},
@@ -951,11 +1353,14 @@ var OperatorMap = MccMap{
 		15: {"IE", "UPC"},
 		16: {"IE", "Carphone Warehouse"},
 		17: {"IE", "Hutchison 3G Ireland limited"},
+		18: {"IE", "Cubic Telecom Limited"},
+		21: {"IE", "Net Feasa Limited"},
+		68: {"IE", "Office of the Government Chief Information Officer"},
 	},
 	274: MncMap{
 		1: {"IS", "Iceland Telecom"},
-		2: {"IS", "Og fjarskipti hf"},
-		3: {"IS", "Og fjarskipti hf"},
+		2: {"IS", "Sýn"},
+		3: {"IS", "Sýn"},
 		4: {"IS", "IMC Island ehf"},
 		8: {"IS", "Iceland Telecom"},
 		11: {"IS", "Nova ehf"},
@@ -963,42 +1368,45 @@ var OperatorMap = MccMap{
 		16: {"IS", "Tismi BV"},
 		22: {"IS", "Landhelgisgæslan (Icelandic Coast Guard)"},
 		31: {"IS", "Iceland Telecom"},
+		91: {"IS", "Neyðarlínan"},
 	},
 	276: MncMap{
-		1: {"AL", "Telekom Albania"},
+		1: {"AL", "One Telecommunications"},
 		2: {"AL", "Vodafone Albania"},
 		3: {"AL", "Albtelecom"},
-		4: {"AL", "Plus Communication"},
 	},
 	278: MncMap{
-		1: {"MT", "Vodafone Malta"},
-		11: {"MT", "YOM Ltd."},
+		1: {"MT", "Epic"},
 		21: {"MT", "Mobile Communications Limited"},
 		30: {"MT", "Mobile Communications Limited"},
 		77: {"MT", "Melita"},
 	},
 	280: MncMap{
 		1: {"CY", "Cyprus Telecommunications Authority"},
-		10: {"CY", "MTN Group"},
+		2: {"CY", "Cyprus Telecommunications Authority"},
+		10: {"CY", "Monaco Telecom"},
 		20: {"CY", "PrimeTel PLC"},
 		22: {"CY", "Lemontel Ltd"},
-		23: {"CY", "Mundio Mobile Cyprus Ltd."},
 	},
 	282: MncMap{
-		1: {"GE", "Geocell Limited"},
-		2: {"GE", "Magticom GSM"},
-		3: {"GE", "Magtifix"},
-		4: {"GE", "Mobitel LLC"},
-		5: {"GE", "JSC Silknet"},
+		1: {"GE", "Silknet"},
+		2: {"GE", "MagtiCom"},
+		3: {"GE", "MagtiCom"},
+		4: {"GE", "Mobitel"},
+		5: {"GE", "Silknet"},
 		6: {"GE", "JSC Compatel"},
-		7: {"GE", "GlobalCell Ltd"},
-		8: {"GE", "JSC Silknet"},
-		9: {"GE", "Gmobile Ltd"},
-		10: {"GE", "Premium Net International SRL Ltd"},
-		11: {"GE", "Mobilive Ltd"},
+		7: {"GE", "GlobalCell"},
+		8: {"GE", "Silknet"},
+		9: {"GE", "Gmobile"},
+		10: {"GE", "Premium Net International SRL"},
+		11: {"GE", "Mobilive"},
+		12: {"GE", "Telecom1 Ltd"},
+		13: {"GE", "Asanet Ltd"},
+		14: {"GE", "DataHouse Global"},
+		22: {"GE", "Myphone Ltd"},
 	},
 	283: MncMap{
-		1: {"AM", "ArmenTel"},
+		1: {"AM", "Veon Armenia CJSC"},
 		4: {"AM", "Karabakh Telecom"},
 		5: {"AM", "K Telecom CJSC"},
 		10: {"AM", "Ucom LLC"},
@@ -1009,7 +1417,7 @@ var OperatorMap = MccMap{
 		5: {"BG", "Telenor (Bulgaria)"},
 		7: {"BG", "НАЦИОНАЛНА КОМПАНИЯ ЖЕЛЕЗОПЪТНА ИНФРАСТРУКТУРА"},
 		11: {"BG", "Bulsatcom"},
-		13: {"BG", "Max Telecom LTD"},
+		13: {"BG", "Ti.com JSC"},
 	},
 	286: MncMap{
 		1: {"TR", "Turkcell Iletisim Hizmetleri A.S."},
@@ -1017,8 +1425,9 @@ var OperatorMap = MccMap{
 		3: {"TR", "Türk Telekom"},
 	},
 	288: MncMap{
-		1: {"FO", "Faroese Telecom"},
-		2: {"FO", "Vodafone Faroe Islands"},
+		1: {"FO", "Føroya Tele"},
+		2: {"FO", "Nema"},
+		3: {"FO", "Tosa Sp/F"},
 	},
 	290: MncMap{
 		1: {"GL", "TELE Greenland A/S"},
@@ -1029,16 +1438,18 @@ var OperatorMap = MccMap{
 	},
 	293: MncMap{
 		10: {"SI", "SŽ - Infrastruktura, d.o.o."},
+		11: {"SI", "BeeIN d.o.o."},
 		20: {"SI", "COMPATEL Ltd"},
+		21: {"SI", "NOVATEL d.o.o."},
 		40: {"SI", "A1 Slovenija"},
 		41: {"SI", "Telekom Slovenije"},
 		64: {"SI", "T-2 d.o.o."},
 		70: {"SI", "Tušmobil d.o.o."},
+		86: {"SI", "ELEKTRO GORENJSKA, d.d"},
 	},
 	294: MncMap{
 		1: {"MK", "Makedonski Telekom"},
-		2: {"MK", "ONE.VIP DOO"},
-		3: {"MK", "ONE.VIP DOO"},
+		3: {"MK", "A1 Macedonia DOOEL"},
 		4: {"MK", "Lycamobile LLC"},
 		11: {"MK", "MOBIK TELEKOMUNIKACII DOOEL Skopje"},
 	},
@@ -1047,27 +1458,31 @@ var OperatorMap = MccMap{
 		2: {"LI", "Salt Liechtenstein AG"},
 		5: {"LI", "Telecom Liechtenstein AG"},
 		6: {"LI", "Cubic Telecom AG"},
-		7: {"LI", "First Mobile AG"},
 		9: {"LI", "EMnify GmbH"},
 		10: {"LI", "Soracom LI Ltd."},
+		11: {"LI", "DIMOCO Messaging AG"},
 	},
 	297: MncMap{
 		1: {"ME", "Telenor Montenegro"},
-		2: {"ME", "T-Mobile Montenegro LLC"},
-		3: {"ME", "MTEL CG"},
+		2: {"ME", "Crnogorski Telekom"},
+		3: {"ME", "m:tel Crna Gora"},
 	},
 	302: MncMap{
+		100: {"CA", "Data on Tap Inc."},
 		130: {"CA", "Xplornet Communications"},
 		131: {"CA", "Xplornet Communications"},
+		150: {"CA", "Cogeco Connexion Inc."},
 		220: {"CA", "Telus Mobility"},
 		221: {"CA", "Telus Mobility"},
 		222: {"CA", "Telus Mobility"},
 		250: {"CA", "ALO Mobile Inc."},
 		270: {"CA", "Bragg Communications"},
 		290: {"CA", "Airtel Wireless"},
-		300: {"CA", "ECOTEL Inc."},
+		300: {"CA", "Ecotel inc."},
+		310: {"CA", "Ecotel inc."},
 		320: {"CA", "Rogers Communications"},
 		340: {"CA", "Execulink"},
+		350: {"CA", "Naskapi Imuun Inc."},
 		370: {"CA", "Fido Solutions (Rogers Wireless)"},
 		380: {"CA", "Keewaytinook Okimakanak Mobile"},
 		420: {"CA", "A.B.C. Allen Business Communications Ltd."},
@@ -1079,36 +1494,43 @@ var OperatorMap = MccMap{
 		520: {"CA", "Videotron"},
 		530: {"CA", "Keewaytinook Okimakanak Mobile"},
 		540: {"CA", "Rovvr Communications Inc."},
-		560: {"CA", "Lynx Mobility"},
+		550: {"CA", "Star Solutions International Inc."},
 		570: {"CA", "LightSquared"},
 		590: {"CA", "Quadro Communications Co-op"},
+		600: {"CA", "Iristel"},
 		610: {"CA", "Bell Mobility"},
 		620: {"CA", "ICE Wireless"},
 		630: {"CA", "Bell Aliant"},
 		650: {"CA", "Thunder Bay Telephone"},
-		655: {"CA", "MTS Mobility"},
 		660: {"CA", "Bell MTS"},
 		670: {"CA", "CityWest"},
 		680: {"CA", "SaskTel Mobility"},
+		681: {"CA", "SaskTel Mobility"},
 		690: {"CA", "Bell Mobility"},
-		701: {"CA", "MB Tel Mobility"},
 		710: {"CA", ""},
 		720: {"CA", "Rogers Communications"},
+		721: {"CA", "Rogers Communications"},
 		730: {"CA", "TerreStar Networks"},
 		750: {"CA", "SaskTel Mobility"},
 		760: {"CA", "Telus Mobility"},
 		770: {"CA", "TNW Wireless Inc."},
 		780: {"CA", "SaskTel Mobility"},
+		781: {"CA", "SaskTel Mobility"},
 		790: {"CA", "NetSet Communications"},
 		820: {"CA", "Rogers Communications"},
 		860: {"CA", "Telus Mobility"},
 		880: {"CA", "Shared Telus, Bell, and SaskTel"},
+		910: {"CA", "Halton Regional Police Service"},
 		940: {"CA", "Wightman Telecom"},
-		990: {"CA", ""},
+		990: {"CA", "Ericsson Canada"},
+		991: {"CA", "Halton Regional Police Service"},
+		996: {"CA", "Powertech Labs"},
+		998: {"CA", "Institut de Recherche d’Hydro-Québec"},
 	},
 	308: MncMap{
 		1: {"PM", "St. Pierre-et-Miquelon Télécom"},
 		2: {"PM", "GLOBALTEL"},
+		3: {"PM", "St. Pierre-et-Miquelon Télécom"},
 	},
 	310: MncMap{
 		4: {"US", "Verizon Wireless"},
@@ -1116,7 +1538,6 @@ var OperatorMap = MccMap{
 		6: {"US", "Verizon Wireless"},
 		12: {"US", "Verizon Wireless"},
 		13: {"US", "Verizon Wireless"},
-		14: {"US", ""},
 		15: {"US", "Southern Communications"},
 		20: {"US", "Union Telephone Company"},
 		30: {"US", "AT&T Mobility"},
@@ -1125,50 +1546,59 @@ var OperatorMap = MccMap{
 		34: {"US", "Airpeak"},
 		35: {"US", "ETEX Communications, LP"},
 		50: {"US", "Alaska Communications"},
-		53: {"US", "Sprint"},
+		53: {"US", "T-Mobile US"},
 		54: {"US", "Alltel US"},
-		59: {"US", ""},
-		60: {"US", "Consolidated Telcom"},
+		59: {"BM", ""},
 		66: {"US", "U.S. Cellular"},
 		70: {"US", "AT&T Mobility"},
 		80: {"US", "AT&T Mobility"},
 		90: {"US", "AT&T Mobility"},
 		100: {"US", "New Mexico RSA 4 East LP"},
 		110: {"US", "PTI Pacifica Inc."},
-		120: {"US", "Sprint Corporation"},
+		120: {"VI", "T-Mobile US"},
 		130: {"US", "Carolina West Wireless"},
 		140: {"US", "Teleguam Holdings, LLC"},
 		150: {"US", "AT&T Mobility"},
 		160: {"US", "T-Mobile US"},
 		170: {"US", "AT&T Mobility"},
 		180: {"US", "West Central Wireless"},
-		190: {"US", "Alaska Wireless Communications, LLC"},
-		260: {"US", "T-Mobile USA"},
+		190: {"US", "Alaska Communications"},
+		260: {"VI", "T-Mobile US"},
 		320: {"US", "Smith Bagley, Inc."},
 		330: {"US", "Wireless Partners, LLC"},
 		340: {"US", "Limitless Mobile, LLC"},
 		360: {"US", "Cellular Network Partnership"},
-		370: {"US", "NTT Docomo Pacific"},
+		370: {"US", "NTT DoCoMo Pacific"},
 		390: {"US", "TX-11 Acquisition, LLC"},
-		400: {"US", "Wave Runner LLC"},
-		410: {"US", "AT&T Mobility"},
+		400: {"US", "IT&E Overseas, Inc"},
+		410: {"VI", "Liberty"},
 		430: {"US", "GCI Communications Corp."},
 		440: {"US", "Numerex"},
 		450: {"US", "Viaero Wireless"},
 		460: {"US", "NewCore Wireless LLC"},
-		470: {"US", "Shenandoah Telecommunications Company"},
-		480: {"US", "Wave Runner LLC"},
+		470: {"US", "NTT DoCoMo Pacific"},
+		480: {"US", "IT&E Overseas, Inc"},
 		490: {"US", "T-Mobile"},
 		500: {"US", "Public Service Cellular Inc."},
-		510: {"US", "Nsighttel Wireless LLC"},
+		510: {"US", "Nsight"},
 		520: {"US", "Transaction Network Services"},
-		530: {"US", "Iowa Wireless Services LLC"},
+		530: {"US", "T-Mobile"},
 		540: {"US", "Hilliary Communications"},
 		550: {"US", "Syniverse Technologies"},
-		570: {"US", "TX-10, LLC and Central Louisiana Cellular, LLC (MTPCS)"},
+		570: {"US", "Broadpoint, LLC"},
 		580: {"US", "Inland Cellular Telephone Company"},
 		590: {"US", "Verizon Wireless"},
-		600: {"US", "New-Cell Inc."},
+		591: {"US", "Verizon Wireless"},
+		592: {"US", "Verizon Wireless"},
+		593: {"US", "Verizon Wireless"},
+		594: {"US", "Verizon Wireless"},
+		595: {"US", "Verizon Wireless"},
+		596: {"US", "Verizon Wireless"},
+		597: {"US", "Verizon Wireless"},
+		598: {"US", "Verizon Wireless"},
+		599: {"US", "Verizon Wireless"},
+		600: {"US", "NewCell Inc."},
+		610: {"US", "Mavenir Systems Inc"},
 		620: {"US", "Nsighttel Wireless LLC"},
 		640: {"US", "Numerex"},
 		650: {"US", "Jasper Technologies"},
@@ -1181,15 +1611,23 @@ var OperatorMap = MccMap{
 		730: {"US", "U.S. Cellular"},
 		740: {"US", "Viaero Wireless"},
 		750: {"US", "East Kentucky Network, LLC"},
-		770: {"US", "Iowa Wireless Services"},
-		780: {"US", "D. D. Inc."},
-		790: {"US", "PinPoint Communications Inc."},
+		770: {"US", "T-Mobile"},
+		810: {"US", "Pacific Lightwave Inc."},
 		820: {"US", "Verizon Wireless"},
 		840: {"US", "Telecom North America Mobile, Inc."},
 		850: {"US", "Aeris Communications, Inc."},
 		860: {"US", "TX RSA 15B2, LP"},
 		880: {"US", "Advantage Cellular Systems, Inc."},
 		890: {"US", "Verizon Wireless"},
+		891: {"US", "Verizon Wireless"},
+		892: {"US", "Verizon Wireless"},
+		893: {"US", "Verizon Wireless"},
+		894: {"US", "Verizon Wireless"},
+		895: {"US", "Verizon Wireless"},
+		896: {"US", "Verizon Wireless"},
+		897: {"US", "Verizon Wireless"},
+		898: {"US", "Verizon Wireless"},
+		899: {"US", "Verizon Wireless"},
 		900: {"US", "Cable & Communications Corporation"},
 		910: {"US", "Verizon Wireless"},
 		920: {"US", "James Valley Wireless, LLC"},
@@ -1198,7 +1636,7 @@ var OperatorMap = MccMap{
 		950: {"US", "AT&T Mobility"},
 		960: {"US", "UBET Wireless"},
 		970: {"US", "Globalstar"},
-		990: {"US", "Worldcall Interconnect Inc."},
+		990: {"US", "Evolve Cellular Inc."},
 	},
 	311: MncMap{
 		0: {"US", "Mid-Tex Cellular Ltd."},
@@ -1214,16 +1652,18 @@ var OperatorMap = MccMap{
 		90: {"US", "AT&T Mobility"},
 		100: {"US", "Nex-Tech Wireless"},
 		110: {"US", "Verizon Wireless"},
-		120: {"US", "Wave Runner LLC"},
+		120: {"US", "IT&E Overseas, Inc"},
+		130: {"US", "Black & Veatch"},
 		140: {"US", "Cross Telephone Company"},
 		150: {"US", "Wilkes Cellular"},
-		170: {"US", "Broadpoint Inc."},
+		170: {"US", "Tampnet"},
 		190: {"US", "AT&T Mobility"},
+		200: {"US", "Dish Wireless"},
 		210: {"US", "Telnyx LLC"},
 		220: {"US", "U.S. Cellular"},
 		230: {"US", "Cellular South Inc."},
 		240: {"US", "Cordova Wireless"},
-		250: {"US", "Wave Runner LLC"},
+		250: {"US", "IT&E Overseas, Inc"},
 		270: {"US", "Verizon Wireless"},
 		271: {"US", "Verizon Wireless"},
 		272: {"US", "Verizon Wireless"},
@@ -1244,10 +1684,9 @@ var OperatorMap = MccMap{
 		287: {"US", "Verizon Wireless"},
 		288: {"US", "Verizon Wireless"},
 		289: {"US", "Verizon Wireless"},
-		290: {"US", "PinPoint Communications Inc."},
 		320: {"US", "Commnet Wireless"},
 		330: {"US", "Bug Tussel Wireless LLC"},
-		340: {"US", "Illinois Valley Cellular "},
+		340: {"US", "Illinois Valley Cellular"},
 		350: {"US", "Sagebrush Cellular, Inc."},
 		370: {"US", "General Communication Inc."},
 		380: {"US", "New Dimension Wireless Ltd."},
@@ -1258,56 +1697,53 @@ var OperatorMap = MccMap{
 		430: {"US", "RSA 1 LP"},
 		440: {"US", "Bluegrass Cellular LLC"},
 		450: {"US", "Panhandle Telecommunication Systems Inc."},
-		460: {"US", "Electric Imp Inc."},
-		470: {"US", "Vitelcom Cellular Inc."},
+		470: {"VI", "Vitelcom Cellular Inc."},
 		480: {"US", "Verizon Wireless"},
-		490: {"US", "Sprint Corporation"},
+		490: {"US", "T-Mobile US"},
 		530: {"US", "NewCore Wireless LLC"},
-		550: {"US", "Commnet Midwest LLC"},
+		540: {"US", "Coeur Rochester, Inc"},
+		550: {"US", "Commnet Wireless LLC"},
 		560: {"US", "OTZ Communications, Inc."},
+		570: {"US", "Mediacom"},
 		580: {"US", "U.S. Cellular"},
 		590: {"US", "Verizon Wireless"},
 		600: {"US", "Limitless Mobile, LLC"},
 		630: {"US", "Cellular South Inc."},
 		640: {"US", "Standing Rock Telecommunications"},
 		650: {"US", "United Wireless"},
-		660: {"US", "MetroPCS Wireless Inc."},
+		660: {"US", "Metro by T-Mobile"},
 		670: {"US", "Pine Belt Cellular Inc."},
 		680: {"US", "GreenFly LLC"},
 		690: {"US", "TeleBEEPER of New Mexico"},
-		700: {"US", "Midwest Network Solutions Hub LLC"},
-		710: {"US", "Northeast Wireless Networks LLC"},
 		730: {"US", "Proximiti Mobility Inc."},
 		740: {"US", "Telalaska Cellular"},
-		750: {"US", "Flat Wireless LLC"},
 		770: {"US", "Altiostar Networks, Inc."},
+		780: {"AS", "American Samoa Telecommunications"},
 		790: {"US", "Coleman County Telephone Cooperative, Inc."},
 		800: {"US", "Bluegrass Cellular LLC"},
 		810: {"US", "Bluegrass Cellular LLC"},
 		820: {"US", "Sonus Networks"},
 		830: {"US", "Thumb Cellular LP"},
-		840: {"US", "Nsight Spectrum LLC"},
-		850: {"US", "Nsight Spectrum LLC"},
-		860: {"US", "Uintah Basin Electronic Telecommunications "},
-		870: {"US", "Sprint Corporation"},
-		880: {"US", "Sprint Corporation"},
-		890: {"US", "Globecomm Network Services Corporation "},
+		840: {"US", "Nsight"},
+		850: {"US", "Nsight"},
+		860: {"US", "Uintah Basin Electronic Telecommunications"},
+		870: {"US", "Dish Wireless"},
+		880: {"US", "T-Mobile US"},
+		882: {"US", "T-Mobile US"},
+		890: {"US", "Globecomm Network Services Corporation"},
 		900: {"US", "GigSky"},
-		910: {"US", "SI Wireless LLC"},
 		920: {"US", "Missouri RSA 5 Partnership"},
+		930: {"US", "Cox Communications"},
 		950: {"US", "Enhanced Telecommmunications Corp."},
-		960: {"US", "Lycamobile USA Inc."},
 		970: {"US", "Big River Broadband, LLC"},
 		980: {"US", "LigTel Communications"},
 		990: {"US", "VTel Wireless"},
 	},
 	312: MncMap{
-		10: {"US", "Chariton Valley Communication Corporation, Inc"},
+		10: {"US", "Chariton Valley Communications Corporation, Inc"},
 		20: {"US", "Infrastructure Networks, LLC"},
 		30: {"US", "Cross Wireless"},
 		40: {"US", "Custer Telephone Co-op (CTCI)"},
-		60: {"US", "CoverageCo"},
-		70: {"US", "Adams Networks Inc"},
 		80: {"US", "South Georgia Regional Information Technology Authority"},
 		90: {"US", "AT&T Mobility"},
 		100: {"US", "ClearSky Technologies, Inc."},
@@ -1316,21 +1752,19 @@ var OperatorMap = MccMap{
 		150: {"US", "Northwest Missouri Cellular LP"},
 		160: {"US", "RSA1 Limited Partnership"},
 		170: {"US", "Iowa RSA No. 2 LP"},
-		180: {"US", "Limiteless Mobile LLC"},
-		190: {"US", "Sprint Corporation"},
+		180: {"US", "Limitless Mobile LLC"},
+		190: {"US", "T-Mobile US"},
 		210: {"US", "Aspenta International, Inc."},
-		220: {"US", "Chariton Valley Communication Corporation, Inc."},
-		240: {"US", "Sprint Corporation"},
-		250: {"US", "Sprint Corporation"},
+		220: {"US", "Chariton Valley Communications Corporation, Inc."},
+		250: {"US", "T-Mobile US"},
 		260: {"US", "Central LTE Holdings"},
 		270: {"US", "Cellular Network Partnership"},
 		280: {"US", "Cellular Network Partnership"},
-		290: {"US", "Uintah Basin Electronic Telecommunications "},
+		290: {"US", "Uintah Basin Electronic Telecommunications"},
 		300: {"US", "Telecom North America Mobile, Inc."},
 		310: {"US", "Clear Stream Communications, LLC"},
 		320: {"US", "RTC Communications LLC"},
 		330: {"US", "Nemont Communications, Inc."},
-		340: {"US", "Matanuska Telephone Association, Inc."},
 		350: {"US", "Triangle Communication System Inc."},
 		360: {"US", "Wes-Tex Telecommunications, Ltd."},
 		370: {"US", "Commnet Wireless"},
@@ -1340,22 +1774,21 @@ var OperatorMap = MccMap{
 		410: {"US", "Eltopia Communications, LLC"},
 		420: {"US", "Nex-Tech Wireless"},
 		430: {"US", "Silver Star Communications"},
-		440: {"US", "Consolidated Telcom"},
+		440: {"US", "Kajeet, Inc."},
 		450: {"US", "Cable & Communications Corporation"},
 		460: {"US", "Ketchikan Public Utilities (KPU)"},
 		470: {"US", "Carolina West Wireless"},
 		480: {"US", "Sagebrush Cellular, Inc."},
-		490: {"US", "TrustComm, Inc."},
 		510: {"US", "WUE Inc."},
-		530: {"US", "Sprint Corporation"},
+		530: {"US", "T-Mobile US"},
 		550: {"US", "Great Plains Communications, Inc."},
-		570: {"US", "Buffalo-Lake Erie Wireless Systems Co., LLC"},
-		580: {"US", "Morgan, Lewis & Bockius LLP"},
+		580: {"US", "Google LLC"},
 		590: {"US", "Northern Michigan University"},
 		600: {"US", "Sagebrush Cellular, Inc."},
+		610: {"US", "ShawnTech Communications"},
 		620: {"US", "GlobeTouch Inc."},
 		630: {"US", "NetGenuity, Inc."},
-		650: {"US", "365 Wireless LLC"},
+		650: {"US", "Brightlink"},
 		670: {"US", "AT&T Mobility"},
 		680: {"US", "AT&T Mobility"},
 		690: {"US", "TGS, LLC"},
@@ -1375,13 +1808,11 @@ var OperatorMap = MccMap{
 		830: {"US", "Kings County Office of Education"},
 		840: {"US", "South Georgia Regional Information Technology Authority"},
 		850: {"US", "Onvoy Spectrum, LLC"},
-		860: {"US", "Flat Wireless, LLC"},
 		870: {"US", "GigSky Mobile, LLC"},
 		880: {"US", "Albemarle County Public Schools"},
 		890: {"US", "Circle Gx"},
 		900: {"US", "Flat West Wireless, LLC"},
 		910: {"US", "East Kentucky Network, LLC"},
-		920: {"US", "Northeast Wireless Networks LLC"},
 		930: {"US", "Hewlett-Packard Communication Services, LLC"},
 		940: {"US", "Webformix"},
 		950: {"US", "Custer Telephone Co-op (CTCI)"},
@@ -1391,16 +1822,26 @@ var OperatorMap = MccMap{
 		990: {"US", "Premier Holdings LLC"},
 	},
 	313: MncMap{
-		0: {"US", "Tennessee Wireless "},
+		0: {"US", "Tennessee Wireless"},
 		10: {"US", "Cross Wireless LLC"},
 		20: {"US", "Cambridge Telephone Company Inc."},
-		30: {"US", "Eagle Telephone System Inc."},
+		30: {"US", "AT&T Mobility"},
 		40: {"US", "Nucla-Naturita Telephone Company"},
 		60: {"US", "Country Wireless"},
+		61: {"US", "Country Wireless"},
 		70: {"US", "Midwest Network Solutions Hub LLC"},
 		80: {"US", "Speedwavz LLP"},
 		90: {"US", "Vivint Wireless, Inc."},
-		100: {"US", "700 MHz Public Safety Broadband"},
+		100: {"US", "AT&T FirstNet"},
+		110: {"US", "AT&T FirstNet"},
+		120: {"US", "AT&T FirstNet"},
+		130: {"US", "AT&T FirstNet"},
+		140: {"US", "AT&T FirstNet"},
+		150: {"US", "700 MHz Public Safety Broadband"},
+		160: {"US", "700 MHz Public Safety Broadband"},
+		170: {"US", "700 MHz Public Safety Broadband"},
+		180: {"US", "700 MHz Public Safety Broadband"},
+		190: {"US", "700 MHz Public Safety Broadband"},
 		200: {"US", "Mercury Network Corporation"},
 		210: {"US", "AT&T Mobility"},
 		220: {"US", "Custer Telephone Co-op (CTCI)"},
@@ -1408,24 +1849,83 @@ var OperatorMap = MccMap{
 		240: {"US", "Fundamental Holdings, Corp."},
 		250: {"US", "Imperial County Office of Education"},
 		260: {"US", "Expeto Wireless Inc."},
-		270: {"US", "Blackstar Management"},
 		280: {"US", "King Street Wireless, LP"},
 		290: {"US", "Gulf Coast Broadband LLC"},
 		300: {"US", "Cambio WiFi of Delmarva, LLC"},
 		310: {"US", "CAL.NET, Inc."},
 		320: {"US", "Paladin Wireless"},
 		330: {"US", "CenturyTel Broadband Services LLC"},
-		340: {"US", "Dish Network"},
-		350: {"US", "Dish Network"},
-		360: {"US", "Dish Network"},
+		340: {"US", "Dish Wireless"},
 		370: {"US", "Red Truck Wireless, LLC"},
 		380: {"US", "OptimERA Inc."},
 		390: {"US", "Altice USA Wireless, Inc."},
 		400: {"US", "Texoma Communications, LLC"},
 		410: {"US", "pdvWireless"},
+		420: {"US", "Hudson Valley Wireless"},
+		440: {"US", "Arvig Enterprises, Inc."},
+		450: {"US", "Spectrum Wireless Holdings, LLC"},
+		460: {"US", "Mobi, Inc."},
+		470: {"US", "San Diego Gas & Electric Company"},
+		480: {"US", "Ready Wireless, LLC"},
+		490: {"US", "Puloli, Inc."},
+		500: {"US", "Shelcomm, Inc."},
+		510: {"US", "Puerto Rico Telephone Company"},
+		520: {"US", "Florida Broadband, Inc."},
+		540: {"US", "Nokia Innovations US LLC"},
+		550: {"US", "Mile High Networks LLC"},
+		560: {"US", "Transit Wireless LLC"},
+		570: {"US", "Cellular Network Partnership"},
+		580: {"US", "Telecall Telecommunications Corp."},
+		590: {"US", "Southern Communications Services, Inc."},
+		600: {"US", "ST Engineering iDirect"},
+		610: {"US", "Crystal Automation Systems, Inc."},
+		620: {"US", "OmniProphis Corporation"},
+		630: {"US", "LICT  Corporation"},
+		640: {"US", "Geoverse LLC"},
+		650: {"US", "Chevron USA, Inc."},
+		660: {"US", "Hudson Valley Wireless"},
+		670: {"US", "Hudson Valley Wireless"},
+		680: {"US", "Hudson Valley Wireless"},
+		690: {"US", "Shenandoah Cable Television, LLC"},
+		700: {"US", "Ameren Services Company"},
+		710: {"US", "Extent Systems"},
+		720: {"US", "1st Point Communications, LLC"},
+		730: {"US", "TruAccess Networks"},
+		740: {"US", "RTO Wireless, LLC"},
+		750: {"US", "CellTex Networks, LLC"},
+		760: {"US", "Hologram, Inc."},
+		770: {"US", "Tango Networks"},
+		790: {"PR", "Liberty Cablevision of Puerto Rico LLC"},
+		840: {"US", "CellBlox Acqusitions"},
+		850: {"US", "Softcom Internet Communications, Inc"},
+		860: {"US", "AMG Technology Investment Group"},
+		870: {"US", "ElektraFi LLC"},
+		880: {"US", "Shuttle wireless"},
+		890: {"US", "Tulare County Office of Education"},
+		900: {"US", "Tribal Networks"},
+		910: {"US", "San Diego Gas & Electric"},
+		920: {"US", "JCI"},
+		930: {"US", "Standing Rock Telecom"},
+		940: {"US", "Motorola Solutions"},
+		950: {"US", "Cheyenne and Arapaho Development Group"},
+		960: {"US", "Townes 5G, LLC"},
+		970: {"US", "Tycrhron"},
+		990: {"US", "Ericsson US"},
 	},
-	316: MncMap{
-		11: {"US", "Southern Communications Services"},
+	314: MncMap{
+		10: {"US", "Boingo Wireless Inc."},
+		20: {"US", "Spectrum Wireless Holdings, LLC"},
+		30: {"US", "Baicells Technologies North America Inc."},
+		60: {"US", "Texas A&M University"},
+		70: {"US", "Texas A&M University"},
+		80: {"US", "Texas A&M University"},
+		90: {"US", "Southern LINC"},
+		200: {"US", "XF Wireless Investments, LLC"},
+		210: {"US", "Telecom Resource Center"},
+		220: {"US", "Securus Technologies"},
+	},
+	315: MncMap{
+		10: {"US", "Citizens Broadband Radio Service"},
 	},
 	330: MncMap{
 		0: {"PR", "PR Wireless"},
@@ -1434,7 +1934,6 @@ var OperatorMap = MccMap{
 	},
 	334: MncMap{
 		1: {"MX", "Comunicaciones Digitales Del Norte, S.A. de C.V."},
-		10: {"MX", "AT&T Mexico"},
 		20: {"MX", "América Móvil"},
 		30: {"MX", "Telefónica"},
 		50: {"MX", "AT&T Mexico"},
@@ -1443,11 +1942,21 @@ var OperatorMap = MccMap{
 		70: {"MX", "AT&T Mexico"},
 		80: {"MX", "AT&T Mexico"},
 		90: {"MX", "AT&T Mexico"},
+		100: {"MX", "Telecomunicaciones de México"},
+		110: {"MX", "Maxcom Telecomunicaciones, S.A.B. de C.V."},
+		120: {"MX", "Quickly Phone, S.A. de C.V."},
+		130: {"MX", "Axtel, S.A.B. de C.V."},
 		140: {"MX", "Altán Redes S.A.P.I. de C.V."},
+		150: {"MX", "Ultravisión, S.A. de C.V."},
+		160: {"MX", "Cablevisión Red, S.A. de C.V."},
+		170: {"MX", "Oxio Mobile, S.A. de C.V."},
+		180: {"MX", "FREEDOMPOP MÉXICO, S.A. DE C.V."},
+		190: {"MX", "VIASAT TECNOLOGÍA, S.A. DE C.V."},
 	},
 	338: MncMap{
-		40: {"JM", "Symbiote Investment Limited"},
-		50: {"JM", "Digicel (Turks & Caicos) Limited"},
+		5: {"LC", "Digicel"},
+		50: {"TC", "Digicel (Turks & Caicos) Limited"},
+		80: {"JM", "Rock Mobile Limited"},
 		110: {"JM", "Cable & Wireless Communications"},
 		180: {"JM", "Cable & Wireless Communications"},
 	},
@@ -1456,12 +1965,12 @@ var OperatorMap = MccMap{
 		2: {"GP", "Outremer Telecom"},
 		3: {"GP", "UTS Caraïbe"},
 		8: {"GP", "Dauphin Telecom"},
+		9: {"GP", "Free Caraïbe"},
 		20: {"GP", "DIGICEL Antilles Française Guyane"},
 	},
 	342: MncMap{
 		600: {"BB", "LIME (formerly known as Cable & Wireless)"},
 		750: {"BB", "Digicel (Barbados) Limited"},
-		800: {"BB", "Ozone Wireless Inc."},
 	},
 	344: MncMap{
 		30: {"AG", "Antigua Public Utilities Authority"},
@@ -1470,6 +1979,7 @@ var OperatorMap = MccMap{
 		930: {"AG", "AT&T Wireless"},
 	},
 	346: MncMap{
+		1: {"KY", "WestTel Ltd."},
 		50: {"KY", "Digicel Cayman Ltd."},
 		140: {"KY", "Cable & Wireless (Cayman Islands) Limited"},
 	},
@@ -1485,6 +1995,7 @@ var OperatorMap = MccMap{
 		2: {"BM", "M3 Wireless"},
 		5: {"BM", "Telecom Networks"},
 		11: {"BM", "Deltronics"},
+		15: {"BM", "FKB Net Ltd."},
 	},
 	352: MncMap{
 		30: {"GD", "Digicel Grenada Ltd."},
@@ -1507,19 +2018,19 @@ var OperatorMap = MccMap{
 		110: {"VC", "Cable & Wireless (St. Vincent & the Grenadines) Ltd"},
 	},
 	362: MncMap{
-		31: {"CW", "Eutel N.V."},
+		31: {"BQ", "Eutel N.V."},
 		33: {"CW", "WICC N.V."},
-		51: {"CW", "Telcell N.V."},
+		51: {"SX", "Telcell N.V."},
 		54: {"CW", "East Caribbean Cellular"},
-		59: {"CW", "United Telecommunication Service N.V. (UTS)"},
-		60: {"CW", "United Telecommunication Service N.V. (UTS)"},
+		59: {"BQ", "Liberty Latin America"},
+		60: {"BQ", "Liberty Latin America"},
 		63: {"CW", "CSC N.V."},
 		68: {"CW", "Curaçao Telecom N.V."},
 		69: {"CW", "Curaçao Telecom N.V."},
 		74: {"CW", "PCS N.V."},
-		76: {"CW", "Antiliano Por N.V."},
-		78: {"CW", "Telefonia Bonairiano N.V."},
-		91: {"CW", "United Telecommunication Service N.V. (UTS)"},
+		76: {"BQ", "Antiliano Por N.V."},
+		78: {"BQ", "Telefonia Bonairiano N.V."},
+		91: {"CW", "Liberty Latin America"},
 		94: {"CW", "Bòbò Frus N.V."},
 	},
 	363: MncMap{
@@ -1531,7 +2042,7 @@ var OperatorMap = MccMap{
 		49: {"BS", "Cable Bahamas Ltd"},
 	},
 	365: MncMap{
-		10: {"AI", "Weblinks Limited"},
+		10: {"AI", "Digicel"},
 		840: {"AI", "Cable & Wireless"},
 	},
 	366: MncMap{
@@ -1558,8 +2069,7 @@ var OperatorMap = MccMap{
 	},
 	376: MncMap{
 		350: {"TC", "Cable & Wireless West Indies Ltd (Turks & Caicos)"},
-		352: {"TC", "Cable & Wireless West Indies Ltd (Turks & Caicos)"},
-		360: {"TC", "Cable & Wireless West Indies Ltd (Turks & Caicos)"},
+		360: {"TC", "Digicel (Turks & Caicos) Limited"},
 	},
 	400: MncMap{
 		1: {"AZ", ""},
@@ -1577,7 +2087,8 @@ var OperatorMap = MccMap{
 		77: {"KZ", "MTS"},
 	},
 	402: MncMap{
-		11: {"BT", "B-Mobile / Bhutan Telecom Ltd."},
+		11: {"BT", "Bhutan Telecom Limited"},
+		17: {"BT", "Bhutan Telecom Limited"},
 		77: {"BT", "Tashi InfoComm Limited"},
 	},
 	404: MncMap{
@@ -1595,36 +2106,27 @@ var OperatorMap = MccMap{
 		14: {"IN", "Punjab"},
 		15: {"IN", "Uttar Pradesh (East)"},
 		16: {"IN", "North East"},
-		17: {"IN", "West Bengal"},
 		18: {"IN", "Himachal Pradesh"},
 		19: {"IN", "Kerala"},
 		20: {"IN", "Mumbai"},
-		21: {"IN", "Mumbai"},
 		22: {"IN", "Maharashtra & Goa"},
+		23: {"IN", "West Bengal"},
 		24: {"IN", "Gujarat"},
-		25: {"IN", "Bihar"},
 		27: {"IN", "Maharashtra & Goa"},
-		28: {"IN", "Orissa"},
-		29: {"IN", "Assam"},
 		30: {"IN", "Kolkata"},
 		31: {"IN", "Kolkata"},
 		34: {"IN", "Haryana"},
-		35: {"IN", "Himachal Pradesh"},
 		36: {"IN", "Bihar & Jharkhand"},
-		37: {"IN", "Jammu & Kashmir"},
 		38: {"IN", "Assam"},
 		40: {"IN", "Chennai"},
-		41: {"IN", "Chennai"},
-		42: {"IN", "Tamil Nadu"},
 		43: {"IN", "Tamil Nadu"},
 		44: {"IN", "Karnataka"},
 		45: {"IN", "Karnataka"},
 		46: {"IN", "Kerala"},
-		48: {"IN", "Unknown"},
 		49: {"IN", "Andhra Pradesh and Telangana"},
 		50: {"IN", "North East"},
 		51: {"IN", "Himachal Pradesh"},
-		52: {"IN", "Orissa"},
+		52: {"IN", "Odisha"},
 		53: {"IN", "Punjab"},
 		54: {"IN", "Uttar Pradesh (West)"},
 		55: {"IN", "Uttar Pradesh (East)"},
@@ -1645,7 +2147,7 @@ var OperatorMap = MccMap{
 		73: {"IN", "Andhra Pradesh and Telangana"},
 		74: {"IN", "West Bengal"},
 		75: {"IN", "Bihar"},
-		76: {"IN", "Orissa"},
+		76: {"IN", "Odisha"},
 		77: {"IN", "North East"},
 		78: {"IN", "Madhya Pradesh & Chattishgarh"},
 		79: {"IN", "Andaman Nicobar"},
@@ -1657,10 +2159,9 @@ var OperatorMap = MccMap{
 		85: {"IN", "West Bengal"},
 		86: {"IN", "Karnataka"},
 		87: {"IN", "Rajasthan"},
-		88: {"IN", "Vodafone Punjab"},
+		88: {"IN", "Punjab"},
 		89: {"IN", "Uttar Pradesh (East)"},
 		90: {"IN", "Maharashtra"},
-		91: {"IN", "Kolkata"},
 		92: {"IN", "Mumbai"},
 		93: {"IN", "Madhya Pradesh"},
 		94: {"IN", "Tamil Nadu"},
@@ -1670,7 +2171,6 @@ var OperatorMap = MccMap{
 		98: {"IN", "Gujarat"},
 	},
 	405: MncMap{
-		1: {"IN", "Andhra Pradesh and Telangana"},
 		3: {"IN", "Bihar"},
 		4: {"IN", "Chennai"},
 		5: {"IN", "Delhi & NCR"},
@@ -1684,38 +2184,16 @@ var OperatorMap = MccMap{
 		13: {"IN", "Maharashtra & Goa"},
 		14: {"IN", "Madhya Pradesh"},
 		15: {"IN", "Mumbai"},
-		17: {"IN", "Orissa"},
+		17: {"IN", "Odisha"},
 		18: {"IN", "Punjab"},
 		19: {"IN", "Rajasthan"},
 		20: {"IN", "Tamil Nadu"},
 		21: {"IN", "Uttar Pradesh (East)"},
 		22: {"IN", "Uttar Pradesh (West)"},
 		23: {"IN", "West Bengal"},
-		25: {"IN", "Andhra Pradesh and Telangana"},
-		26: {"IN", "Assam"},
-		27: {"IN", "Bihar/Jharkhand"},
-		28: {"IN", "Chennai"},
-		29: {"IN", "Delhi"},
-		30: {"IN", "Gujarat"},
-		31: {"IN", "Haryana"},
-		32: {"IN", "Himachal Pradesh"},
-		33: {"IN", "Jammu & Kashmir"},
-		34: {"IN", "Karnataka"},
-		35: {"IN", "Kerala"},
-		36: {"IN", "Kolkata"},
-		37: {"IN", "Maharashtra & Goa"},
-		38: {"IN", "Madhya Pradesh"},
-		39: {"IN", "Mumbai"},
-		41: {"IN", "Orissa"},
-		42: {"IN", "Punjab"},
-		43: {"IN", "Rajasthan"},
-		44: {"IN", "Tamil Nadu including Chennai"},
-		45: {"IN", "Uttar Pradesh (E)"},
-		46: {"IN", "Uttar Pradesh (W) & Uttarakhand"},
-		47: {"IN", "West Bengal"},
 		51: {"IN", "West Bengal"},
 		52: {"IN", "Bihar & Jharkhand"},
-		53: {"IN", "Orissa"},
+		53: {"IN", "Odisha"},
 		54: {"IN", "Uttar Pradesh (East)"},
 		55: {"IN", "Jammu & Kashmir"},
 		56: {"IN", "Assam"},
@@ -1725,35 +2203,17 @@ var OperatorMap = MccMap{
 		750: {"IN", "Jammu & Kashmir"},
 		751: {"IN", "Assam"},
 		752: {"IN", "Bihar & Jharkhand"},
-		753: {"IN", "Orissa"},
+		753: {"IN", "Odisha"},
 		754: {"IN", "Himachal Pradesh"},
 		755: {"IN", "North East"},
 		756: {"IN", "Madhya Pradesh & Chhattisgarh"},
 		799: {"IN", "Mumbai"},
-		800: {"IN", "Delhi & NCR"},
-		801: {"IN", "Andhra Pradesh and Telangana"},
-		803: {"IN", "Karnataka"},
-		804: {"IN", "Maharashtra & Goa"},
-		805: {"IN", "Mumbai"},
-		806: {"IN", "Rajasthan"},
-		809: {"IN", "Kerala"},
-		810: {"IN", "Uttar Pradesh (East)"},
-		811: {"IN", "Uttar Pradesh (West)"},
-		818: {"IN", "Uttar Pradesh (West)"},
-		819: {"IN", "Andhra Pradesh and Telangana"},
-		820: {"IN", "Karnataka"},
-		821: {"IN", "Kerala"},
-		822: {"IN", "Kolkata"},
-		824: {"IN", "Assam"},
-		827: {"IN", "Gujarat"},
-		834: {"IN", "Madhya Pradesh"},
 		840: {"IN", "West Bengal"},
 		845: {"IN", "Assam"},
 		846: {"IN", "Jammu & Kashmir"},
-		847: {"IN", "Karnataka"},
 		848: {"IN", "Kolkata"},
 		849: {"IN", "North East"},
-		850: {"IN", "Orissa"},
+		850: {"IN", "Odisha"},
 		851: {"IN", "Punjab"},
 		852: {"IN", "Tamil Nadu"},
 		853: {"IN", "West Bengal"},
@@ -1769,7 +2229,7 @@ var OperatorMap = MccMap{
 		863: {"IN", "Madhya Pradesh"},
 		864: {"IN", "Maharashtra"},
 		865: {"IN", "North East"},
-		866: {"IN", "Orissa"},
+		866: {"IN", "Odisha"},
 		867: {"IN", "Punjab"},
 		868: {"IN", "Rajasthan"},
 		869: {"IN", "Tamil Nadu (incl. Chennai)"},
@@ -1778,15 +2238,10 @@ var OperatorMap = MccMap{
 		872: {"IN", "Delhi"},
 		873: {"IN", "Kolkata"},
 		874: {"IN", "Mumbai"},
-		875: {"IN", "Assam"},
-		880: {"IN", "West Bengal"},
-		881: {"IN", "Assam"},
 		908: {"IN", "Andhra Pradesh and Telangana"},
 		909: {"IN", "Delhi"},
 		910: {"IN", "Haryana"},
 		911: {"IN", "Maharashtra"},
-		927: {"IN", "Gujarat"},
-		929: {"IN", "Maharashtra"},
 	},
 	410: MncMap{
 		1: {"PK", "Mobilink-PMCL"},
@@ -1810,13 +2265,11 @@ var OperatorMap = MccMap{
 	413: MncMap{
 		1: {"LK", "Mobitel (Pvt) Ltd"},
 		2: {"LK", "Dialog Axiata PLC"},
-		3: {"LK", "Etisalat Lanka (Pvt) Ltd"},
 		4: {"LK", "Lanka Bell Ltd"},
 		5: {"LK", "Bharti Airtel Lanka (Pvt) Ltd"},
 		8: {"LK", "Hutchison Telecommunications Lanka (Pvt) Ltd"},
 		11: {"LK", "Dialog Broadband Networks (Pvt) Ltd"},
 		12: {"LK", "Sri Lanka Telecom PLC"},
-		13: {"LK", "Lanka Bell Ltd"},
 	},
 	414: MncMap{
 		0: {"MM", "Myanmar Posts and Telecommunications"},
@@ -1827,8 +2280,10 @@ var OperatorMap = MccMap{
 		5: {"MM", "Ooredoo Myanmar"},
 		6: {"MM", "Telenor Myanmar"},
 		9: {"MM", "Myanmar National Tele & Communication Co., Ltd"},
-		20: {"MM", "Amara Communication Co.,Ltd"},
-		21: {"MM", "Amara Communication Co.,Ltd"},
+		20: {"MM", "Amara Communication Co., Ltd"},
+		21: {"MM", "Amara Communication Co., Ltd"},
+		22: {"MM", "Fortune Telecom Co., Ltd"},
+		23: {"MM", "Global Technology Co., Ltd"},
 	},
 	415: MncMap{
 		1: {"LB", "MIC 1"},
@@ -1842,6 +2297,7 @@ var OperatorMap = MccMap{
 	417: MncMap{
 		1: {"SY", "Syriatel Mobile Telecom"},
 		2: {"SY", "MTN Syria"},
+		3: {"SY", "Wafa Telecom"},
 		9: {"SY", "Syrian Telecom"},
 	},
 	418: MncMap{
@@ -1858,25 +2314,27 @@ var OperatorMap = MccMap{
 	419: MncMap{
 		2: {"KW", "Zain Kuwait"},
 		3: {"KW", "National Mobile Telecommunications"},
-		4: {"KW", "Kuwait Telecommunication Company"},
+		4: {"KW", "Saudi Telecom Company"},
 	},
 	420: MncMap{
 		1: {"SA", "Saudi Telecom Company"},
 		3: {"SA", "Etihad Etisalat Company"},
 		4: {"SA", "Zain Saudi Arabia"},
 		5: {"SA", "Virgin Mobile Saudi Arabia"},
+		6: {"SA", "Lebara Mobile"},
 		21: {"SA", "Saudi Railways GSM"},
 	},
 	421: MncMap{
 		1: {"YE", ""},
 		2: {"YE", "Spacetel Yemen"},
 		3: {"YE", "Yemen Mobile"},
-		4: {"YE", "Y"},
+		4: {"YE", "HiTS-UNITEL"},
 	},
 	422: MncMap{
 		2: {"OM", "Oman Telecommunications Company"},
 		3: {"OM", "Omani Qatari Telecommunications Company SAOC"},
 		4: {"OM", "Oman Telecommunications Company"},
+		6: {"OM", "Oman Telecommunication Company SAOC"},
 	},
 	424: MncMap{
 		2: {"AE", "Emirates Telecom Corp"},
@@ -1887,25 +2345,24 @@ var OperatorMap = MccMap{
 		2: {"IL", "Cellcom Israel Ltd."},
 		3: {"IL", "Pelephone Communications Ltd."},
 		4: {"IL", "Globalsim Ltd"},
-		5: {"IL", "Palestine Cellular Communications, Ltd."},
-		6: {"IL", "Wataniya Palestine Mobile Telecommunications Company"},
+		5: {"PS", "Palestine Cellular Communications, Ltd."},
+		6: {"PS", "Ooredoo Palestine"},
 		7: {"IL", "Hot Mobile Ltd."},
-		8: {"IL", "Golan Telecom Ltd"},
+		8: {"IL", "Golan Telecom Ltd."},
 		9: {"IL", "Marathon 018 Xphone Ltd."},
-		11: {"IL", "365 Telecom"},
-		12: {"IL", "Free Telecom"},
-		13: {"IL", "Ituran Cellular Communications"},
-		14: {"IL", "Alon Cellular Ltd."},
-		15: {"IL", "Home Cellular"},
+		10: {"IL", "Partner Communications Company Ltd."},
+		12: {"IL", "Widely Mobile"},
 		16: {"IL", "Rami Levy Communications Ltd."},
-		17: {"IL", "Gale Phone"},
 		18: {"IL", "Cellact Communications Ltd."},
-		19: {"IL", "Azi Communications Ltd."},
+		19: {"IL", "019 Communication Services Ltd. / TELZAR"},
 		20: {"IL", "Bezeq The Israeli Telecommunication Corp Ltd."},
 		21: {"IL", "B.I.P. Communications Ltd."},
+		22: {"IL", "Maskyoo Telephonia Ltd."},
 		23: {"IL", "Beezz Communication Solutions Ltd."},
 		24: {"IL", "Partner Communications Company Ltd."},
+		25: {"IL", "Israel Ministry of Defense"},
 		26: {"IL", "LB Annatel Ltd."},
+		27: {"IL", "BITIT Ltd."},
 		28: {"IL", "PHI Networks"},
 		29: {"IL", "CG Networks"},
 	},
@@ -1913,16 +2370,17 @@ var OperatorMap = MccMap{
 		1: {"BH", "Bahrain Telecommunications Company"},
 		2: {"BH", "Zain Bahrain"},
 		3: {"BH", "Civil Aviation Authority"},
-		4: {"BH", "Viva Bahrain"},
+		4: {"BH", "STC Bahrain"},
 		5: {"BH", "Bahrain Telecommunications Company"},
 	},
 	427: MncMap{
-		1: {"QA", "ooredoo"},
+		1: {"QA", "Ooredoo"},
 		2: {"QA", "Vodafone Qatar"},
 		5: {"QA", "Ministry of Interior"},
 		6: {"QA", "Ministry of Interior"},
 	},
 	428: MncMap{
+		33: {"MN", "Ondo"},
 		88: {"MN", "Unitel LLC"},
 		91: {"MN", "Skytel LLC"},
 		98: {"MN", "G-Mobile LLC"},
@@ -1936,8 +2394,9 @@ var OperatorMap = MccMap{
 	},
 	432: MncMap{
 		1: {"IR", "Ertebatat Iran"},
-		2: {"IR", "Azartel Mobile"},
-		8: {"IR", "Shatel Mobile"},
+		2: {"IR", "NeginTel"},
+		6: {"IR", "Ertebatat-e Arian Tel Co."},
+		8: {"IR", "Shatel Group"},
 		10: {"IR", "Samantel Mobile"},
 		11: {"IR", "Mobile Communications Company of Iran (MCI)"},
 		12: {"IR", "Dadeh Dostar asr Novin p.j.s. co & Information Technology Company of Iran"},
@@ -1948,11 +2407,12 @@ var OperatorMap = MccMap{
 		32: {"IR", "TCI of Iran and Iran Mobin"},
 		35: {"IR", "MTN Irancell Telecommunications Services Company"},
 		40: {"IR", "Ertebatat Mobinnet"},
-		50: {"IR", "Arya Resaneh Tadbir"},
+		45: {"IR", "Farabord Dadeh Haye Iranian Co."},
+		50: {"IR", "Shatel Group"},
 		70: {"IR", "Telephone Communications Company of Iran"},
 		71: {"IR", "Telephone Communications Company of Iran"},
 		90: {"IR", "IRAPHONE GHESHM of Iran"},
-		93: {"IR", "Iraphone"},
+		93: {"IR", "Farzanegan Pars"},
 		99: {"IR", "TCI of Iran and Rightel"},
 	},
 	434: MncMap{
@@ -1960,8 +2420,9 @@ var OperatorMap = MccMap{
 		4: {"UZ", "Unitel LLC"},
 		5: {"UZ", "Coscom"},
 		6: {"UZ", "RUBICON WIRELESS COMMUNICATION"},
-		7: {"UZ", "Universal Mobile Systems"},
+		7: {"UZ", "Universal Mobile Systems (UMS)"},
 		8: {"UZ", "Uzbektelekom"},
+		9: {"UZ", "OOO «Super iMAX»"},
 	},
 	436: MncMap{
 		1: {"TJ", "JV Somoncom"},
@@ -1981,41 +2442,53 @@ var OperatorMap = MccMap{
 		11: {"KG", "iTel"},
 	},
 	438: MncMap{
-		1: {"TM", "MTS Turkmenistan"},
 		2: {"TM", "Altyn Asyr"},
 		3: {"TM", "AŞTU"},
 	},
 	440: MncMap{
 		0: {"JP", "SoftBank Corp."},
-		1: {"JP", "UQ Communications Inc."},
+		1: {"JP", "KDDI Corporation"},
 		2: {"JP", "Hanshin Cable Engineering Co., Ltd."},
 		3: {"JP", "Internet Initiative Japan Inc."},
 		4: {"JP", "Japan Radio Company, Ltd."},
 		5: {"JP", "Wireless City Planning Inc."},
 		6: {"JP", "SAKURA Internet Inc."},
-		7: {"JP", "LTE-X, Inc."},
+		7: {"JP", "closip, Inc."},
+		8: {"JP", "Panasonic Systems Solutions Japan Co., Ltd."},
+		9: {"JP", "Marubeni Wireless Communications Inc."},
 		10: {"JP", "NTT DoCoMo, Inc."},
+		11: {"JP", "Rakuten Mobile Network, Inc."},
+		12: {"JP", "Cable media waiwai Co., Ltd."},
+		13: {"JP", "NTT Communications Corporation"},
+		14: {"JP", "Grape One Co., Ltd."},
+		15: {"JP", "BB Backbone Corp."},
+		16: {"JP", "Nokia Innovations Japan G.K."},
+		17: {"JP", "Osaka Gas Business Create Co., Ltd."},
+		18: {"JP", "Kintetsu Cable Network Co., Ltd."},
+		19: {"JP", "NEC Networks & System Integration Corporation"},
 		20: {"JP", "SoftBank Corp."},
 		21: {"JP", "SoftBank Corp."},
+		22: {"JP", "JTOWER Inc."},
+		23: {"JP", "Fujitsu Ltd."},
 		50: {"JP", "KDDI Corporation"},
 		51: {"JP", "KDDI Corporation"},
 		52: {"JP", "KDDI Corporation"},
 		53: {"JP", "KDDI Corporation"},
-		54: {"JP", "KDDI Corporation"},
-		70: {"JP", "KDDI Corporation"},
-		71: {"JP", "KDDI Corporation"},
-		72: {"JP", "KDDI Corporation"},
-		73: {"JP", "KDDI Corporation"},
-		74: {"JP", "KDDI Corporation"},
-		75: {"JP", "KDDI Corporation"},
-		76: {"JP", "KDDI Corporation"},
-		78: {"JP", "Okinawa Cellular Telephone"},
-		91: {"JP", "Tokyo Organising Committee of the Olympic and Paralympic Games"},
 	},
 	441: MncMap{
 		0: {"JP", "Wireless City Planning Inc."},
 		1: {"JP", "SoftBank Corp."},
-		10: {"JP", "UQ Communications Inc."},
+		200: {"JP", "Soracom Inc."},
+		201: {"JP", "Aurens Co., Ltd."},
+		202: {"JP", "Sony Wireless Communications Inc."},
+		203: {"JP", "Gujo City"},
+		204: {"JP", "Wicom Inc."},
+		205: {"JP", "Katch Network Inc."},
+		206: {"JP", "Mitsubishi Electric Corp."},
+		207: {"JP", "Mitsui Knowledge Industry Co., Ltd."},
+		208: {"JP", "Chudenko Corp."},
+		209: {"JP", "Cable Television Toyama Inc."},
+		210: {"JP", "Nippon Telegraph and Telephone East Corp."},
 	},
 	450: MncMap{
 		1: {"KR", "Globalstar Asia Pacific"},
@@ -2034,6 +2507,8 @@ var OperatorMap = MccMap{
 		4: {"VN", "Viettel Telecom"},
 		5: {"VN", "Hanoi Telecom"},
 		7: {"VN", "GTEL Mobile JSC"},
+		8: {"VN", "Indochina Telecom"},
+		9: {"VN", "MOBICAST JSC"},
 	},
 	454: MncMap{
 		0: {"HK", "CSL Limited"},
@@ -2044,7 +2519,6 @@ var OperatorMap = MccMap{
 		6: {"HK", "SmarTone Mobile Communications Limited"},
 		7: {"HK", "China Unicom (Hong Kong) Limited"},
 		8: {"HK", "Truphone Limited"},
-		9: {"HK", "China Motion Telecom"},
 		11: {"HK", "China-Hong Kong Telecom"},
 		12: {"HK", "China Mobile Hong Kong Company Limited"},
 		13: {"HK", "China Mobile Hong Kong Company Limited"},
@@ -2054,22 +2528,20 @@ var OperatorMap = MccMap{
 		17: {"HK", "SmarTone Mobile Communications Limited"},
 		19: {"HK", "PCCW-HKT"},
 		20: {"HK", "PCCW-HKT"},
-		21: {"HK", "21Vianet Mobile Ltd."},
 		22: {"HK", "263 Mobile Communications (HongKong) Limited"},
 		24: {"HK", "Multibyte Info Technology Ltd"},
 		25: {"HK", "Hong Kong Government"},
 		26: {"HK", "Hong Kong Government"},
 		29: {"HK", "PCCW-HKT"},
-		30: {"HK", "China Data Enterprises Ltd"},
+		30: {"HK", "China Mobile Hong Kong Company Limited"},
 		31: {"HK", "China Telecom Global Limited"},
 		32: {"HK", "Hong Kong Broadband Network Ltd"},
 		35: {"HK", "Webbing Hong Kong Ltd"},
+		36: {"HK", "Easco Telecommunications Limited"},
 	},
 	455: MncMap{
 		0: {"MO", "Smartone – Comunicações Móveis, S.A."},
 		1: {"MO", "Companhia de Telecomunicações de Macau, S.A.R.L."},
-		2: {"MO", "China Telecom (Macau) Company Limited"},
-		3: {"MO", "Hutchison Telephone (Macau), Limitada"},
 		4: {"MO", "Companhia de Telecomunicações de Macau, S.A.R.L."},
 		5: {"MO", "Hutchison Telephone (Macau), Limitada"},
 		6: {"MO", "Smartone – Comunicações Móveis, S.A."},
@@ -2091,6 +2563,7 @@ var OperatorMap = MccMap{
 		1: {"LA", "Lao Telecom"},
 		2: {"LA", "Enterprise of Telecommunications Lao"},
 		3: {"LA", "Star Telecom Co., Ltd"},
+		7: {"LA", "Best Telecom Co., Ltd"},
 		8: {"LA", "VimpelCom Lao Ltd"},
 	},
 	460: MncMap{
@@ -2105,23 +2578,18 @@ var OperatorMap = MccMap{
 	},
 	466: MncMap{
 		1: {"TW", "Far EasTone Telecommunications Co Ltd"},
-		2: {"TW", "Far EasTone Telecommunications Co Ltd"},
-		3: {"TW", "Far EasTone Telecommunications Co Ltd"},
 		5: {"TW", "Asia Pacific Telecom"},
-		6: {"TW", "Far EasTone Telecommunications Co Ltd"},
 		9: {"TW", "Vmax Telecom"},
 		10: {"TW", "Global Mobile Corp."},
-		11: {"TW", "LDTA/Chunghwa Telecom"},
 		12: {"TW", "Ambit Microsystems"},
-		88: {"TW", "Far EasTone Telecommunications Co Ltd"},
 		89: {"TW", "Taiwan Star Telecom"},
 		90: {"TW", "Taiwan Star Telecom"},
 		92: {"TW", "Chunghwa Telecom"},
 		97: {"TW", "Taiwan Mobile Co. Ltd"},
 	},
 	467: MncMap{
-		5: {"KR", "Cheo Technology Jv Company"},
-		6: {"KR", "Cheo Technology Jv Company"},
+		5: {"KP", "Cheo Technology Jv Company"},
+		6: {"KP", "Cheo Technology Jv Company"},
 	},
 	470: MncMap{
 		1: {"BD", "Grameenphone Ltd."},
@@ -2130,12 +2598,11 @@ var OperatorMap = MccMap{
 		4: {"BD", "Teletalk Bangladesh Limited"},
 		5: {"BD", "Pacific Bangladesh Telecom Limited"},
 		7: {"BD", "Bharti Airtel Bangladesh Ltd."},
-		9: {"BD", "Bangladesh Internet Exchange Limited (BIEL)"},
 		10: {"BD", "Banglalion Communications Ltd."},
 	},
 	472: MncMap{
 		1: {"MV", "Dhivehi Raajjeyge Gulhun"},
-		2: {"MV", "Wataniya Telecom Maldives"},
+		2: {"MV", "Ooredoo Maldives"},
 	},
 	502: MncMap{
 		10: {"MY", "Maxis, DiGi, Celcom, XOX"},
@@ -2147,7 +2614,6 @@ var OperatorMap = MccMap{
 		17: {"MY", "Maxis Communications Berhad"},
 		18: {"MY", "U Mobile Sdn Bhd"},
 		19: {"MY", "Celcom Axiata Berhad"},
-		20: {"MY", "Electcoms Berhad"},
 		150: {"MY", "Tune Talk Sdn Bhd"},
 		152: {"MY", "YTL Communications Sdn Bhd"},
 		153: {"MY", "Webe Digital Sdn Bhd"},
@@ -2157,34 +2623,33 @@ var OperatorMap = MccMap{
 	},
 	505: MncMap{
 		1: {"AU", "Telstra Corporation Limited"},
-		2: {"AU", "Singtel Optus Proprietary Limited"},
-		3: {"AU", "Vodafone Hutchison Australia Proprietary Limited"},
+		2: {"AU", "Singtel Optus Pty Ltd"},
+		3: {"AU", "Vodafone Hutchison Australia Pty Ltd"},
 		4: {"AU", "Department of Defence"},
-		7: {"AU", "Vodafone Network Pty. Ltd."},
+		7: {"AU", "Vodafone Network Pty Ltd"},
 		10: {"AU", "Norfolk Telecom"},
-		11: {"AU", "Telstra Corporation Ltd."},
-		13: {"AU", "Railcorp, Transport for New South Wales"},
+		11: {"AU", "Telstra Corporation Limited"},
+		13: {"AU", "Railcorp, Transport for NSW"},
 		14: {"AU", "TPG Telecom"},
 		16: {"AU", "Victorian Rail Track"},
 		17: {"AU", "Optus"},
-		18: {"AU", "Pactel International Pty Ltd"},
 		19: {"AU", "Lycamobile Pty Ltd"},
 		20: {"AU", "Ausgrid Corporation"},
 		21: {"AU", "Queensland Rail Limited"},
 		22: {"AU", "iiNet Ltd"},
-		23: {"AU", "Challenge Networks Pty. Ltd."},
-		24: {"AU", "Advanced Communications Technologies Pty. Ltd."},
+		23: {"AU", "Challenge Networks Pty Ltd"},
+		24: {"AU", "Advanced Communications Technologies Pty Ltd"},
 		25: {"AU", "Pilbara Iron Company Services Pty Ltd"},
-		26: {"AU", "Dialogue Communications Pty. Ltd."},
+		26: {"AU", "Dialogue Communications Pty Ltd"},
 		27: {"AU", "Nexium Telecommunications"},
 		28: {"AU", "RCOM International Pty Ltd"},
 		30: {"AU", "Compatel Limited"},
-		31: {"AU", "BHP Billiton"},
+		31: {"AU", "BHP"},
 		32: {"AU", "Thales Australia"},
 		33: {"AU", "CLX Networks Pty Ltd"},
 		34: {"AU", "Santos Limited"},
 		35: {"AU", "MessageBird Pty Ltd"},
-		36: {"AU", "Optus Mobile Pty. Ltd."},
+		36: {"AU", "Optus Mobile Pty Ltd"},
 		37: {"AU", "Yancoal Australia Ltd"},
 		38: {"AU", "Truphone Pty Ltd"},
 		39: {"AU", "Telstra Corporation Ltd."},
@@ -2193,25 +2658,33 @@ var OperatorMap = MccMap{
 		42: {"AU", "Groote Eylandt Mining Company Pty Ltd"},
 		43: {"AU", "Arrow Energy Pty Ltd"},
 		44: {"AU", "Roy Hill Iron Ore Pty Ltd"},
-		50: {"AU", "Pivotel Group Pty Limited"},
+		45: {"AU", "Clermont Coal Operations Pty Ltd"},
+		46: {"AU", "AngloGold Ashanti Australia Ltd"},
+		47: {"AU", "Woodside Energy Limited"},
+		48: {"AU", "Titan ICT Pty Ltd"},
+		49: {"AU", "Field Solutions Group Pty Ltd"},
+		50: {"AU", "Pivotel Group Pty Ltd"},
+		51: {"AU", "Fortescue Metals Group"},
+		52: {"AU", "OptiTel Australia"},
+		53: {"AU", "Shell Australia Pty Ltd"},
+		54: {"AU", "Nokia Solutions and Networks Australia Pty Ltd"},
 		61: {"AU", "Commtel Network Solutions Pty Ltd"},
 		62: {"AU", "National Broadband Network Co."},
 		68: {"AU", "National Broadband Network Co."},
 		71: {"AU", "Telstra Corporation Limited"},
 		72: {"AU", "Telstra Corporation Limited"},
-		88: {"AU", "Pivotel Group Pty Limited"},
-		90: {"AU", "Singtel Optus Proprietary Limited"},
+		88: {"AU", "Pivotel Group Pty Ltd"},
+		90: {"AU", "Singtel Optus Proprietary Ltd"},
 	},
 	510: MncMap{
-		0: {"ID", "PT Pasifik Satelit Nusantara (ACeS)"},
-		1: {"ID", "PT Indonesian Satellite Corporation Tbk (INDOSAT)"},
+		0: {"ID", "PT Pasifik Satelit Nusantara"},
+		1: {"ID", "PT Indosat Tbk"},
 		9: {"ID", "PT Smartfren Telecom"},
 		10: {"ID", "PT Telekomunikasi Selular"},
 		11: {"ID", "PT XL Axiata Tbk"},
-		27: {"ID", "PT Sampoerna Telekomunikasi Indonesia"},
 		28: {"ID", "PT Mobile-8 Telecom"},
-		88: {"ID", "PT Internux"},
-		89: {"ID", "PT Hutchison CP Telecommunications"},
+		78: {"ID", "PT Berca Hardayaperkasa"},
+		89: {"ID", "PT Hutchison 3 Indonesia"},
 		99: {"ID", "PT Bakrie Telecom"},
 	},
 	514: MncMap{
@@ -2225,18 +2698,22 @@ var OperatorMap = MccMap{
 		5: {"PH", "Digital Telecommunications Philippines"},
 		11: {"PH", "PLDT via ACeS Philippines"},
 		24: {"PH", "ABS-CBN Convergence with Globe Telecom"},
+		66: {"PH", "Dito Telecommunity Corp."},
 		88: {"PH", "Next Mobile Inc."},
 	},
 	520: MncMap{
-		0: {"TH", "CAT Telecom"},
+		0: {"TH", "National Telecom Public Company Limited"},
+		1: {"TH", "Advanced Info Service"},
 		3: {"TH", "Advanced Wireless Network Company Ltd."},
 		4: {"TH", "True Move H Universal Communication Company Ltd."},
 		5: {"TH", "DTAC TriNet Company Ltd."},
 		9: {"TH", "Royal Thai Police"},
-		15: {"TH", "TOT Public Company Limited"},
+		15: {"TH", "National Telecom Public Company Limited"},
+		17: {"TH", "National Telecom Public Company Limited"},
 		18: {"TH", "Total Access Communications Public Company Ltd."},
 		20: {"TH", "ACeS"},
-		47: {"TH", "TOT Public Company Limited"},
+		47: {"TH", "National Telecom Public Company Limited"},
+		99: {"TH", "True Corporation"},
 	},
 	525: MncMap{
 		1: {"SG", "Singapore Telecom"},
@@ -2247,19 +2724,20 @@ var OperatorMap = MccMap{
 		8: {"SG", "StarHub Mobile"},
 		9: {"SG", "Liberty Wireless Pte Ltd"},
 		10: {"SG", "TPG Telecom Pte Ltd"},
+		11: {"SG", "M1 Limited"},
 		12: {"SG", "GRID Communications Pte Ltd."},
 	},
 	528: MncMap{
-		1: {"BN", "Jabatan Telekom Brunei"},
-		2: {"BN", "B-Mobile Communications Sdn Bhd"},
-		11: {"BN", "Data Stream Technology"},
+		1: {"BN", "Telekom Brunei Berhad"},
+		2: {"BN", "Progresif Cellular Sdn Bhd"},
+		3: {"BN", "Unified National Networks Sdn Bhd"},
+		11: {"BN", "Data Stream Technology Sdn Bhd"},
 	},
 	530: MncMap{
 		1: {"NZ", "Vodafone New Zealand"},
-		3: {"NZ", "Woosh Wireless"},
 		5: {"NZ", "Spark New Zealand"},
-		6: {"NZ", "Spark New Zealand"},
-		7: {"NZ", "Bluereach Limited"},
+		6: {"NZ", "FX Networks"},
+		7: {"NZ", "Dense Air New Zealand"},
 		24: {"NZ", "2degrees"},
 	},
 	536: MncMap{
@@ -2269,6 +2747,7 @@ var OperatorMap = MccMap{
 		1: {"PG", "Bemobile Limited"},
 		2: {"PG", "Telikom PNG Ltd."},
 		3: {"PG", "Digicel PNG"},
+		4: {"PG", "Digitec Communication Ltd."},
 	},
 	539: MncMap{
 		1: {"TO", "Tonga Communications Corporation"},
@@ -2287,7 +2766,7 @@ var OperatorMap = MccMap{
 	},
 	542: MncMap{
 		1: {"FJ", "Vodafone Fiji"},
-		2: {"NR", "Digicel Fiji"},
+		2: {"FJ", "Digicel Fiji"},
 		3: {"FJ", "Telecom Fiji Ltd"},
 	},
 	543: MncMap{
@@ -2297,9 +2776,9 @@ var OperatorMap = MccMap{
 		11: {"AS", "Bluesky"},
 	},
 	545: MncMap{
-		1: {"KI", "Telecom Services Kiribati Ltd"},
+		1: {"KI", "Amalgamated Telecom Holdings Kiribati Limited"},
 		2: {"KI", "OceanLink"},
-		9: {"KI", "Telecom Services Kiribati Ltd"},
+		9: {"KI", "Amalgamated Telecom Holdings Kiribati Limited"},
 	},
 	546: MncMap{
 		1: {"NC", "OPT New Caledonia"},
@@ -2307,7 +2786,7 @@ var OperatorMap = MccMap{
 	547: MncMap{
 		5: {"PF", "VITI"},
 		15: {"PF", "Pacific Mobile Telecom"},
-		20: {"PF", "Tikiphone SA"},
+		20: {"PF", "Onati S.A.S."},
 	},
 	548: MncMap{
 		1: {"CK", "Telecom Cook Islands"},
@@ -2315,7 +2794,7 @@ var OperatorMap = MccMap{
 	549: MncMap{
 		0: {"WS", "Digicel Pacific Ltd."},
 		1: {"WS", "Digicel Pacific Ltd."},
-		27: {"WS", "Bluesky Samoa Ltd"},
+		27: {"WS", "Vodafone Samoa Ltd."},
 	},
 	550: MncMap{
 		1: {"FM", "FSMTC"},
@@ -2326,6 +2805,7 @@ var OperatorMap = MccMap{
 	552: MncMap{
 		1: {"PW", "Palau National Communications Corp."},
 		2: {"PW", "Palau Equipment Company Inc."},
+		99: {"PW", "Palau Mobile Communications Inc."},
 	},
 	553: MncMap{
 		1: {"TV", "Tuvalu Telecom"},
@@ -2362,7 +2842,7 @@ var OperatorMap = MccMap{
 	605: MncMap{
 		1: {"TN", "Orange Tunisie"},
 		2: {"TN", "Tunisie Telecom"},
-		3: {"TN", "ooredoo Tunisiana"},
+		3: {"TN", "Ooredoo Tunisiana"},
 	},
 	606: MncMap{
 		0: {"LY", "Libyana"},
@@ -2376,13 +2856,13 @@ var OperatorMap = MccMap{
 		2: {"GM", "Africell"},
 		3: {"GM", "Comium"},
 		4: {"GM", "QCell Gambia"},
-		5: {"GM", "GAMTEL-Ecowan"},
+		5: {"GM", "Gamtel-Ecowan"},
 		6: {"GM", "NETPAGE"},
 	},
 	608: MncMap{
 		1: {"SN", "Sonatel"},
-		2: {"SN", "Millicom International Cellular S.A."},
-		3: {"SN", "Sudatel"},
+		2: {"SN", "Saga Africa Holdings Limited"},
+		3: {"SN", "Expresso Telecom"},
 		4: {"SN", "CSU-SA"},
 	},
 	609: MncMap{
@@ -2431,7 +2911,6 @@ var OperatorMap = MccMap{
 		2: {"BJ", "Telecel Benin"},
 		3: {"BJ", "Spacetel Benin"},
 		4: {"BJ", "Bell Benin Communications"},
-		5: {"BJ", "Glo Communication Benin"},
 	},
 	617: MncMap{
 		1: {"MU", "Cellplus Mobile Communications Ltd."},
@@ -2462,11 +2941,18 @@ var OperatorMap = MccMap{
 		2: {"GH", "Vodafone Group"},
 		3: {"GH", "Millicom Ghana"},
 		4: {"GH", "Kasapa / Hutchison Telecom"},
+		5: {"GH", "National Security"},
 		6: {"GH", "Airtel"},
 		7: {"GH", "Globacom Group"},
-		8: {"GH", "Surfline Communications Ltd"},
+		9: {"GH", "National Information Technology Agency"},
 		10: {"GH", "Blu Telecommunications"},
 		11: {"GH", "Netafrique Dot Com Ltd"},
+		12: {"GH", "BTL"},
+		13: {"GH", "Goldkey"},
+		14: {"GH", "BusyInternet"},
+		15: {"GH", "Lebara"},
+		16: {"GH", "Telesol"},
+		17: {"GH", "iBurst Africa"},
 	},
 	621: MncMap{
 		20: {"NG", "Bharti Airtel Limited"},
@@ -2477,7 +2963,7 @@ var OperatorMap = MccMap{
 		30: {"NG", "MTN Nigeria Communications Limited"},
 		40: {"NG", "Nigerian Mobile Telecommunications Limited"},
 		50: {"NG", "Globacom Ltd"},
-		60: {"NG", ""},
+		60: {"NG", "Emerging Markets Telecommunication Services Ltd."},
 	},
 	622: MncMap{
 		1: {"TD", "Bharti Airtel SA"},
@@ -2486,14 +2972,15 @@ var OperatorMap = MccMap{
 		7: {"TD", "SotelTchad"},
 	},
 	623: MncMap{
-		1: {"CF", "Centrafrique Telecom Plus"},
+		1: {"CF", "Atlantique Telecom Centrafrique SA"},
 		2: {"CF", "Telecel Centrafrique"},
 		3: {"CF", "Orange RCA"},
-		4: {"CF", "Nationlink Telecom RCA"},
+		4: {"CF", "Azur RCA"},
 	},
 	624: MncMap{
 		1: {"CM", "Mobile Telephone Network Cameroon Ltd"},
 		2: {"CM", "Orange Cameroun S.A."},
+		3: {"CM", "Camtel"},
 		4: {"CM", "Viettel Cameroun"},
 	},
 	625: MncMap{
@@ -2506,13 +2993,12 @@ var OperatorMap = MccMap{
 	},
 	627: MncMap{
 		1: {"GQ", "GETESA"},
-		3: {"GQ", "HiTs EG.SA"},
+		3: {"GQ", "Green Com S.A."},
 	},
 	628: MncMap{
-		1: {"GA", "Gabon Telecom & Libertis S.A."},
-		2: {"GA", "Atlantique Télécom (Etisalat Group) Gabon S.A."},
+		1: {"GA", "Gabon Telecom S.A."},
+		2: {"GA", "Gabon Telecom S.A."},
 		3: {"GA", "Airtel Gabon S.A."},
-		4: {"GA", "USAN Gabon S.A."},
 		5: {"GA", "Réseau de l’Administration Gabonaise"},
 	},
 	629: MncMap{
@@ -2523,16 +3009,15 @@ var OperatorMap = MccMap{
 	630: MncMap{
 		1: {"CD", "Vodacom Congo RDC sprl"},
 		2: {"CD", "Airtel sprl"},
-		4: {"CD", "Cellco"},
 		5: {"CD", "Supercell SPRL"},
-		10: {"CD", ""},
 		86: {"CD", "Orange RDC sarl"},
-		89: {"CD", "OASIS sprl"},
+		89: {"CD", "Orange RDC sarl"},
 		90: {"CD", "Africell RDC sprl"},
 	},
 	631: MncMap{
 		2: {"AO", "UNITEL S.a.r.l."},
 		4: {"AO", "MOVICEL Telecommunications S.A."},
+		5: {"AO", "Africell"},
 	},
 	632: MncMap{
 		1: {"GW", "Guinétel S.A."},
@@ -2542,6 +3027,7 @@ var OperatorMap = MccMap{
 	},
 	633: MncMap{
 		1: {"SC", "Cable & Wireless Seychelles"},
+		5: {"SC", "Intelvision Ltd"},
 		10: {"SC", "Telecom Seychelles Ltd"},
 	},
 	634: MncMap{
@@ -2554,8 +3040,7 @@ var OperatorMap = MccMap{
 	},
 	635: MncMap{
 		10: {"RW", "MTN Rwandacell SARL"},
-		13: {"RW", "TIGO RWANDA S.A"},
-		14: {"RW", "Airtel RWANDA"},
+		13: {"RW", "Airtel RWANDA"},
 		17: {"RW", "Olleh Rwanda Networks"},
 	},
 	636: MncMap{
@@ -2584,10 +3069,12 @@ var OperatorMap = MccMap{
 		4: {"KE", "Mobile Pay Kenya Limited"},
 		6: {"KE", "Finserve Africa Limited"},
 		7: {"KE", "Telkom Kenya"},
-		8: {"KE", "Sema Mobile Services Limited"},
+		8: {"KE", "Wetribe Ltd"},
 		9: {"KE", "Homeland Media Group Limited"},
 		10: {"KE", "Jamii Telecommunications Limited"},
-		11: {"KE", "WiAfrica Kenya Limited"},
+		11: {"KE", "Jambo Telcoms Limited"},
+		12: {"KE", "Infura Limited"},
+		13: {"KE", "Hidiga Investments Ltd"},
 	},
 	640: MncMap{
 		2: {"TZ", "MIC Tanzania Limited"},
@@ -2595,22 +3082,19 @@ var OperatorMap = MccMap{
 		4: {"TZ", "Vodacom Tanzania Limited"},
 		5: {"TZ", "Bharti Airtel"},
 		7: {"TZ", "Tanzania Telecommunication Company LTD (TTCL)"},
-		8: {"TZ", "Benson Informatics Limited"},
 		9: {"TZ", "Viettel Tanzania Limited"},
-		11: {"TZ", "Smile Telecoms Holdings Ltd. "},
+		11: {"TZ", "Smile Telecoms Holdings Ltd."},
 		13: {"TZ", "Wiafrica Tanzania Limited"},
+		14: {"TZ", "MO Mobile Holding Limited"},
 	},
 	641: MncMap{
 		1: {"UG", "Bharti Airtel"},
 		4: {"UG", "Tangerine Uganda Limited"},
-		6: {"UG", "Afrimax Uganda"},
 		10: {"UG", "MTN Uganda"},
 		11: {"UG", "Uganda Telecom Ltd."},
 		14: {"UG", "Africell Uganda"},
 		16: {"UG", "SimbaNET Uganda Limited"},
-		18: {"UG", "Suretelecom Uganda Ltd."},
 		22: {"UG", "Bharti Airtel"},
-		26: {"UG", "Lycamobile Network Services Uganda Limited"},
 		33: {"UG", "Smile Communications Uganda Limited"},
 		40: {"UG", "Civil Aviation Authority (CAA)"},
 		44: {"UG", "K2 Telecom Ltd"},
@@ -2631,16 +3115,18 @@ var OperatorMap = MccMap{
 		1: {"ZM", "Bharti Airtel"},
 		2: {"ZM", "MTN Group"},
 		3: {"ZM", "Zambia Telecommunications Company Ltd"},
+		7: {"ZM", "Liquid Telecom Zambia Limited"},
 	},
 	646: MncMap{
 		1: {"MG", "Bharti Airtel"},
 		2: {"MG", "Orange Madagascar S.A."},
 		4: {"MG", "Telma Mobile S.A."},
+		5: {"MG", "Gulfsat Madagascar S.A."},
 	},
 	647: MncMap{
 		0: {"RE", "Orange La Réunion"},
-		1: {"RE", "BJT Partners"},
-		2: {"RE", "Telco OI"},
+		1: {"YT", "BJT Partners"},
+		2: {"YT", "Telco OI"},
 		3: {"RE", "Telco OI"},
 		4: {"RE", "Zeop mobile"},
 		10: {"RE", "Société Réunionnaise du Radiotéléphone"},
@@ -2657,15 +3143,17 @@ var OperatorMap = MccMap{
 		4: {"NA", "Paratus Telecommunications (Pty)"},
 		5: {"NA", "Demshi Investments CC"},
 		6: {"NA", "MTN Namibia"},
+		7: {"NA", "Capricorn Connect"},
 	},
 	650: MncMap{
 		1: {"MW", "Telecom Network Malawi"},
 		2: {"MW", "Access Communications Ltd"},
-		10: {"MW", "Bharti Airtel Limited"},
+		10: {"MW", "Airtel Malawi Limited"},
 	},
 	651: MncMap{
 		1: {"LS", "Vodacom Lesotho (Pty) Ltd"},
 		2: {"LS", "Econet Ezi-cel"},
+		10: {"LS", "Vodacom Lesotho (Pty) Ltd"},
 	},
 	652: MncMap{
 		1: {"BW", "Mascom Wireless (Pty) Limited"},
@@ -2674,28 +3162,24 @@ var OperatorMap = MccMap{
 	},
 	653: MncMap{
 		1: {"SZ", "SPTC"},
-		2: {"SZ", "Swazi Mobile Limited"},
-		10: {"SZ", "Swazi MTN Limited"},
+		2: {"SZ", "Eswatini Mobile Limited"},
+		10: {"SZ", "MTN Eswatini Limited"},
 	},
 	654: MncMap{
-		1: {"KM", "Comoros Telecom"},
+		1: {"KM", "Comores Telecom"},
 		2: {"KM", "Telecom Malagasy (Telma)"},
 	},
 	655: MncMap{
 		1: {"ZA", "Vodacom"},
 		2: {"ZA", "Telkom SA SOC Ltd"},
-		4: {"ZA", "Sasol (Pty) Ltd."},
+		3: {"ZA", "Telkom SA SOC Ltd"},
 		5: {"ZA", "Telkom SA Ltd"},
 		6: {"ZA", "Sentech (Pty) Ltd"},
 		7: {"ZA", "Cell C (Pty) Ltd"},
 		10: {"ZA", "MTN Group"},
-		11: {"ZA", "South African Police Service Gauteng"},
 		12: {"ZA", "MTN Group"},
-		13: {"ZA", "Neotel Pty Ltd"},
 		14: {"ZA", "Neotel Pty Ltd"},
-		17: {"ZA", "Sishen Iron Ore Company (Ltd) Pty"},
 		19: {"ZA", "Wireless Business Solutions (Pty) Ltd"},
-		21: {"ZA", "Cape Town Metropolitan Council"},
 		24: {"ZA", "SMSPortal (Pty) Ltd."},
 		25: {"ZA", "Wirels Connect"},
 		27: {"ZA", "A to Z Vaal Industrial Supplies Pty Ltd"},
@@ -2708,14 +3192,15 @@ var OperatorMap = MccMap{
 		35: {"ZA", "Kingdom Communications Pty Ltd"},
 		36: {"ZA", "Amatole Telecommunications Pty Ltd"},
 		38: {"ZA", "Wireless Business Solutions (Pty) Ltd"},
-		41: {"ZA", "South African Police Service"},
 		46: {"ZA", "SMS Cellular Services (Pty) Ltd"},
 		50: {"ZA", "Ericsson South Africa (Pty) Ltd"},
 		51: {"ZA", "Integrat (Pty) Ltd"},
 		53: {"ZA", "Lycamobile (Pty) Ltd"},
+		65: {"ZA", "Vodacom Pty Ltd"},
 		73: {"ZA", "Wireless Business Solutions (Pty) Ltd"},
 		74: {"ZA", "Wireless Business Solutions (Pty) Ltd"},
-		75: {"ZA", "Airports Company South Africa"},
+		76: {"ZA", "Comsol Networks (Pty) Ltd"},
+		77: {"ZA", "One Telecom (Pty) Ltd"},
 	},
 	657: MncMap{
 		1: {"ER", "Eritrea Telecommunications Services Corporation"},
@@ -2726,7 +3211,6 @@ var OperatorMap = MccMap{
 	659: MncMap{
 		2: {"SS", "MTN South Sudan"},
 		3: {"SS", "Gemtel"},
-		4: {"SS", "Network of the World (NOW)"},
 		6: {"SS", "Zain South Sudan"},
 		7: {"SS", "Sudani"},
 	},
@@ -2751,26 +3235,24 @@ var OperatorMap = MccMap{
 		1: {"HN", "Servicios de Comunicaciones de Honduras S.A. de C.V."},
 		2: {"HN", "Celtel"},
 		30: {"HN", "Empresa Hondureña de Telecomunicaciones"},
-		40: {"HN", "Digicel de Honduras"},
 	},
 	710: MncMap{
 		21: {"NI", "Empresa Nicaragüense de Telecomunicaciones, S.A. (ENITEL) (América Móvil)"},
-		30: {"NI", "Telefonía Celular de Nicaragua, S.A. (Telefónica, S.A.)"},
+		30: {"NI", "Telefonía Celular de Nicaragua, S.A."},
 		73: {"NI", "Servicios de Comunicaciones S.A."},
 	},
 	712: MncMap{
 		1: {"CR", "Instituto Costarricense de Electricidad"},
 		2: {"CR", "Instituto Costarricense de Electricidad"},
 		3: {"CR", "Claro CR Telecomunicaciones (Aló)"},
-		4: {"CR", "Telefónica Móviles Costa Rica"},
-		20: {"CR", "Virtualis S.A."},
+		4: {"CR", "Liberty Latin America"},
 	},
 	714: MncMap{
 		1: {"PA", "Cable & Wireless Panama S.A."},
-		2: {"PA", "Telefónica Moviles Panama S.A, Bell South Corp. (BSC)"},
+		2: {"PA", "Grupo de Comunicaciones Digitales, S.A."},
 		3: {"PA", "América Móvil"},
 		4: {"PA", "Digicel Group"},
-		20: {"PA", "Telefónica Móviles de Panama S.A"},
+		20: {"PA", "Grupo de Comunicaciones Digitales, S.A."},
 	},
 	716: MncMap{
 		6: {"PE", "Telefónica del Perú S.A.A."},
@@ -2797,13 +3279,15 @@ var OperatorMap = MccMap{
 		3: {"BR", "Telecom Italia Mobile"},
 		4: {"BR", "Telecom Italia Mobile"},
 		5: {"BR", "Claro"},
-		6: {"BR", "Vivo S.A."},
-		10: {"BR", "Vivo S.A."},
-		11: {"BR", "Vivo S.A."},
+		6: {"BR", "Telefônica Brasil S.A."},
+		10: {"BR", "Telefônica Brasil S.A."},
+		11: {"BR", "Telefônica Brasil S.A."},
+		12: {"BR", "Claro"},
 		15: {"BR", "Sercomtel Celular"},
-		17: {"BR", "Correios Celular"},
+		17: {"BR", "Correios Celular[pt]"},
 		18: {"BR", "Datora (Vodafone)"},
-		23: {"BR", "Vivo S.A."},
+		21: {"BR", "Ligue Telecom"},
+		23: {"BR", "Telefônica Brasil S.A."},
 		24: {"BR", "Amazonia Celular"},
 		28: {"BR", ""},
 		30: {"BR", "TNL PCS Oi"},
@@ -2841,6 +3325,8 @@ var OperatorMap = MccMap{
 		20: {"CL", "Inversiones Santa Fe Limitada"},
 		22: {"CL", "Cellplus SpA"},
 		23: {"CL", "Claro Servicios Empresariales S. A."},
+		26: {"CL", "WILL S.A."},
+		27: {"CL", "Cibeles Telecom S.A."},
 		99: {"CL", "WILL Telefonía"},
 	},
 	732: MncMap{
@@ -2850,7 +3336,7 @@ var OperatorMap = MccMap{
 		4: {"CO", "COMPATEL COLOMBIA SAS"},
 		20: {"CO", "Une EPM Telecomunicaciones S.A. E.S.P."},
 		99: {"CO", "Empresas Municipales de Cali"},
-		101: {"CO", "COMCEL S.A."},
+		101: {"CO", "Comunicacion Celular S.A. (Comcel)"},
 		103: {"CO", "Colombia Móvil S.A. ESP"},
 		111: {"CO", "Colombia Móvil S.A. ESP"},
 		123: {"CO", "Colombia Telecomunicaciones S.A. ESP"},
@@ -2861,7 +3347,11 @@ var OperatorMap = MccMap{
 		176: {"CO", "DirecTV Colombia Ltda"},
 		187: {"CO", "Empresa de Telecomunicaciones de Bogotá S.A. ESP"},
 		199: {"CO", "SUMA Movil SAS"},
-		208: {"CO", "UFF Movil SAS"},
+		210: {"CO", "Hablame Colombia SAS ESP"},
+		220: {"CO", "Libre Tecnologias SAS"},
+		230: {"CO", "Setroc Mobile Group SAS"},
+		240: {"CO", "Logistica Flash Colombia SAS"},
+		360: {"CO", "Partners Telecom Colombia SAS"},
 	},
 	734: MncMap{
 		2: {"VE", "Corporacion Digitel C.A."},
@@ -2875,6 +3365,7 @@ var OperatorMap = MccMap{
 		3: {"BO", "Telefónica Celular De Bolivia S.A"},
 	},
 	738: MncMap{
+		0: {"GY", "E-Networks Inc."},
 		1: {"GY", "U-Mobile (Cellular) Inc."},
 		2: {"GY", "Guyana Telephone & Telegraph Co."},
 		3: {"GY", "Quark Communications Inc."},
@@ -2886,12 +3377,15 @@ var OperatorMap = MccMap{
 		2: {"EC", "Corporación Nacional de Telecomunicaciones (CNT EP)"},
 		3: {"EC", "Otecel S.A."},
 	},
+	742: MncMap{
+		4: {"GF", "Free Caraïbe"},
+	},
 	744: MncMap{
-		1: {"PY", "Hola Paraguay S.A"},
+		1: {"PY", "Hola Paraguay S.A."},
 		2: {"PY", "AMX Paraguay S.A."},
 		3: {"PY", "Compañia Privada de Comunicaciones S.A."},
 		4: {"PY", "Telefónica Celular Del Paraguay S.A. (Telecel)"},
-		5: {"PY", "Núcleo S.A(TIM)"},
+		5: {"PY", "Núcleo S.A. (TIM)"},
 		6: {"PY", "Copaco S.A."},
 	},
 	746: MncMap{
@@ -2900,9 +3394,7 @@ var OperatorMap = MccMap{
 		5: {"SR", "Telecommunications Company Suriname (Telesur)"},
 	},
 	748: MncMap{
-		0: {"UY", "Administración Nacional de Telecomunicaciones"},
 		1: {"UY", "Administración Nacional de Telecomunicaciones"},
-		3: {"UY", "Administración Nacional de Telecomunicaciones"},
 		7: {"UY", "Telefónica Móviles Uruguay"},
 		10: {"UY", "AM Wireless Uruguay S.A."},
 	},

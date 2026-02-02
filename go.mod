@@ -1,4 +1,4 @@
-module github.com/onlinecity/go-phone-iso3166
+module github.com/Neur0toxine/go-phone-iso3166
 
 go 1.12
 

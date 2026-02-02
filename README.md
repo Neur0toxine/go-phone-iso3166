@@ -1,7 +1,7 @@
 # phone-iso3166
 
-[![Go Report Card](https://goreportcard.com/badge/github.com/onlinecity/go-phone-iso3166)](https://goreportcard.com/report/github.com/onlinecity/go-phone-iso3166)
-[![go-doc](https://godoc.org/github.com/onlinecity/go-phone-iso3166?status.svg)](https://godoc.org/github.com/onlinecity/go-phone-iso3166)
+[![Go Report Card](https://goreportcard.com/badge/github.com/Neur0toxine/go-phone-iso3166)](https://goreportcard.com/report/github.com/Neur0toxine/go-phone-iso3166)
+[![go-doc](https://godoc.org/github.com/Neur0toxine/go-phone-iso3166?status.svg)](https://godoc.org/github.com/Neur0toxine/go-phone-iso3166)
 
 Maps an E.164 (international) phone number to the ISO-3166-1 alpha 2 (two letter) country code, associated with that number.
 
@@ -12,8 +12,12 @@ It's based on it's python namesake [onlinecity/phone-iso3166](https://github.com
 ### Usage
 
 ```go
-import phoneiso3166 "github.com/onlinecity/go-phone-iso3166"
-println(phoneiso3166.E164.Lookup(4566118311)) // prints: DK
+import (
+    "fmt"
+    phoneiso3166 "github.com/Neur0toxine/go-phone-iso3166"
+)
+
+fmt.Println(phoneiso3166.E164.Lookup(4566118311)) // prints: DK
 ```
 
 
@@ -24,7 +28,7 @@ phone-iso3166 is reasonable fast
 ```
 goos: darwin
 goarch: amd64
-pkg: github.com/onlinecity/go-phone-iso3166
+pkg: github.com/Neur0toxine/go-phone-iso3166
 BenchmarkE164Lookup-8           	20000000	       102 ns/op	      16 B/op	       1 allocs/op
 BenchmarkE164LookupPrealloc-8   	20000000	        74.3 ns/op	       0 B/op	       0 allocs/op
 BenchmarkE164LookupBuffer-8     	20000000	       105 ns/op	      16 B/op	       1 allocs/op
